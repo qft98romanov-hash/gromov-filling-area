@@ -1,122 +1,138 @@
-# Гипотеза Громова о площади заполнения окружности
+# Gromov's circle filling area conjecture
 
-**30 ноября 2026 года.** Для любого ориентируемого риманова изометрического заполнения окружности длины $2\pi$, без ограничений на род, мы получили
+[Русская версия](README.ru.md)
 
-$$
-\boxed{\displaystyle
-\operatorname{Area}(M)\ \geq\ K
-=\frac{346163855059091}{560000000000000}\,\pi^2
-=6{,}10089340605225602256\ldots .}
-$$
+**30 November 2026.** For every compact, connected, orientable Riemannian surface that isometrically fills the circle of length $`2\pi`$, with no restriction on genus, we obtain
 
-Константа $K$ превосходит константу теоремы 1.1 Циюэ Тана на $0{,}03518061634821880\ldots$ при тех же предположениях. Это рабочий результат с компьютерно-ассистированным доказательством. Проверяющая программа и сертификаты доступны для независимой проверки. [Доказательство](proof/math_RU.md) · [Уточнение граничной поправки](refinement/README.md) · [Точная константа](refinement/results.json) · [Журналы проверки](validation/README.md) · [Теорема Тана](https://hexagonmath.org/pdf/2611.00218v2).
+```math
+\mathrm{Area}(M) \ge K
+= \frac{346163855059091}{560000000000000}\,\pi^2
+= 6.10089340605225602256\ldots .
+```
 
-Первоначальный сертификат дал $K_0=(86540963717479/140000000000000)\pi^2=6{,}10089340271818028\ldots$. При подготовке этой версии мы проверили следующую сохранённую итерацию с той же базовой формой. Её выигрыш равен в точности $(1081/3200000000000)\pi^2$. В репозитории приведены оба сертификата. [Первоначальная оценка](proof/results.json) · [Сравнение двух итераций](refinement/README.md).
+The constant improves on Qiyue Tang's Theorem 1.1 by $`0.03518061634821880\ldots`$ under the same hypotheses. The computer-assisted proof uses rational certificates that can be checked with standard Python. [Proof](proof/math_RU.md) · [Exact constants](refinement/results.json) · [Verification logs](validation/README.md) · [Tang, Theorem 1.1](https://hexagonmath.org/pdf/2611.00218v2).
 
-## 1. Что утверждает гипотеза
+The first certificate gave $`K_0 = 6.10089340271818028\ldots`$. The refined boundary weights increase it by exactly $`(1081/3200000000000)\pi^2`$. Both certificates are available here. [First certificate](proof/results.json) · [Refined boundary correction](refinement/README.md).
 
-Пусть $C_L=\mathbb R/L\mathbb Z$ — окружность длины $L$ с расстоянием меньшей дуги. Рассмотрим компактную связную ориентируемую риманову поверхность $M$ с одной компонентой границы и параметризацией $\gamma:C_L\to\partial M$ по длине. Требуется, чтобы для любых $s,t\in C_L$ выполнялось
+## 1. The conjecture
 
-$$
-d_M\bigl(\gamma(s),\gamma(t)\bigr)=d_{C_L}(s,t)
-=\min_{k\in\mathbb Z}|s-t+kL|.
-$$
+Let $`C_L = \mathbb{R}/L\mathbb{Z}`$ be the circle of length $`L`$ with its shorter-arc distance. Let $`M`$ be a compact, connected, orientable Riemannian surface with one boundary component and an arclength parametrization $`\gamma \colon C_L \to \partial M`$. We say that $`M`$ is an isometric filling if
 
-Величина $d_M$ — инфимум длин путей **по всей поверхности**. Условие означает, что между двумя граничными точками нельзя сократить путь, уйдя внутрь. Например, плоский круг единичного радиуса имеет хорду длины $2$ между концами диаметра, хотя длина граничной полуокружности равна $\pi$.
+```math
+d_M\bigl(\gamma(s),\gamma(t)\bigr)
+= d_{C_L}(s,t)
+= \min_{k\in\mathbb{Z}}\lvert s-t+kL\rvert
+\qquad (s,t\in C_L).
+```
 
-Громов предположил, что
+Here $`d_M`$ is the intrinsic distance on all of $`M`$. So a path through the interior cannot shorten the distance between boundary points. For example, the flat unit disk has a chord of length $`2`$ between opposite boundary points, whereas the shorter boundary arc has length $`\pi`$.
 
-$$
-\operatorname{FillArea}^{\mathrm{or}}(C_L)
-:=\inf_{M}\operatorname{Area}(M)=\frac{L^2}{2\pi}.
-$$
+Gromov conjectured that the infimum over all such fillings is
 
-Круглая полусфера радиуса $L/(2\pi)$ достигает этой площади и сохраняет все расстояния экватора. Открытая часть задачи — нижняя оценка для заполнений произвольного рода. При $L=2\pi$ требуемая константа равна $2\pi=6{,}2831853071\ldots$. Масштабирование переводит наш результат в $\operatorname{Area}(M)\ge K(L/(2\pi))^2$. [М. Громов, *Filling Riemannian manifolds* (1983), § 2.2, с. 13](https://www.ihes.fr/~gromov/wp/site/wp-content/uploads/2018/08/fillingRiemannianManifolds.pdf#page=13).
+```math
+\mathrm{FillArea}^{\mathrm{or}}(C_L)
+= \inf_M \mathrm{Area}(M)
+= \frac{L^2}{2\pi}.
+```
 
-## 2. Какие случаи были известны
+The round hemisphere of radius $`L/(2\pi)`$ attains this area and preserves all equatorial distances. At $`L=2\pi`$, the conjectural lower bound is $`2\pi = 6.2831853071\ldots`$. Our result scales to $`\mathrm{Area}(M) \ge K (L/(2\pi))^2`$. [Gromov, *Filling Riemannian manifolds* (1983), § 2.2, p. 13](https://www.ihes.fr/~gromov/wp/site/wp-content/uploads/2018/08/fillingRiemannianManifolds.pdf#page=13).
 
-В таблице $L=2\pi$. Верхние две строки дают точную константу Громова в указанных топологических классах. Нижние строки позволяют сравнить оценки при произвольном роде.
+## 2. Known cases and earlier bounds
 
-| Предположения | Доказанный результат | Источник |
+The table uses $`L=2\pi`$ and writes $`A=\mathrm{Area}(M)`$.
+
+| Hypotheses | Result | Source |
 | --- | --- | --- |
-| Род $0$ (диск) | $A\ge 2\pi$. Отождествление антиподов границы даёт проективную плоскость, к которой применяется неравенство Пу. | [Пу, 1952](https://msp.org/pjm/1952/2-1/pjm-v2-n1-p06-s.pdf) · [Громов, с. 59](https://www.ihes.fr/~gromov/wp/site/wp-content/uploads/2018/08/fillingRiemannianManifolds.pdf#page=59) |
-| Род $1$; также гиперэллиптический случай в высшем роде | $A\ge 2\pi$. В общем случае гиперэллиптичность требуется от ориентирующего двойного накрытия замкнутой поверхности, полученной отождествлением антиподов. | [Бангерт, Кроук, Иванов, Кац, 2005, теорема 1.7 и следствие 1.8](https://arxiv.org/abs/math/0405583) |
-| Любой род, любая ориентируемость | $A\ge 14\zeta(3)/\pi\approx 5{,}35677$. Для ориентируемых поверхностей кубическая поправка даёт $A>5{,}40154$. | [Чэнь, Ли, Чжун, 2026](https://arxiv.org/abs/2609.08251) |
-| Любой род, любая ориентируемость | $A\ge 11\pi^2/20\approx 5{,}42828$ посредством полиэдральных заполнений. | [Цюст, 2026, следствие 4.6](https://arxiv.org/html/2610.29593v1#S4.SS6) |
-| Любой род, ориентируемые поверхности | $A>6{,}06571278970403721852$. Точная константа дана в формуле (1.3). | [Тан, 2026, теорема 1.1](https://hexagonmath.org/pdf/2611.00218v2) |
+| Genus zero (disk) | $`A\ge 2\pi`$. Identifying antipodal boundary points yields a real projective plane, to which Pu's systolic inequality applies. | [Pu, 1952](https://msp.org/pjm/1952/2-1/pjm-v2-n1-p06-s.pdf) · [Gromov, p. 59](https://www.ihes.fr/~gromov/wp/site/wp-content/uploads/2018/08/fillingRiemannianManifolds.pdf#page=59) |
+| Genus one, and the hyperelliptic case in higher genus | $`A\ge 2\pi`$. In higher genus, the hypothesis concerns the orientation double cover of the closed surface obtained by identifying antipodal boundary points. | [Bangert, Croke, Ivanov and Katz, 2005, Theorem 1.7 and Corollary 1.8](https://arxiv.org/abs/math/0405583) |
+| Arbitrary genus and orientability | $`A\ge 14\zeta(3)/\pi \approx 5.35677`$. A cubic perturbation gives $`A\gt 5.40154`$ for orientable fillings. | [Chen, Li and Zhong, 2026](https://arxiv.org/abs/2609.08251) |
+| Arbitrary genus and orientability | $`A\ge 11\pi^2/20\approx 5.42828`$ via polyhedral fillings. | [Züst, 2026, Corollary 4.6](https://arxiv.org/html/2610.29593v1#S4.SS6) |
+| Orientable, arbitrary genus | $`A\gt 6.06571278970403721852`$. Equation (1.3) gives the exact coefficient of $`\pi^2`$. | [Tang, 2026, Theorem 1.1](https://hexagonmath.org/pdf/2611.00218v2) |
 
-Более общую теорему о минимальности диска среди дисков с заданными граничными расстояниями доказал Сергей Иванов для метрик, все геодезические которых минимизируют длину. [С. Иванов, *Filling minimality of Finslerian 2-discs*](https://arxiv.org/abs/0910.2257).
+Ivanov also proved filling minimality among disks for Riemannian disks whose geodesics are all minimizing. [Ivanov, *Filling minimality of Finslerian 2-discs*](https://arxiv.org/abs/0910.2257).
 
-## 3. Как получается наша оценка
+## 3. Proof and optimization
 
-**Координаты расстояний.** Положим $L=2\pi$, $h=\pi/n$, $\alpha_i=ih$. Каждой антиподальной паре сопоставим 1-липшицеву функцию
+### Distance coordinates
 
-$$
+Set $`L=2\pi`$, $`h=\pi/n`$, and $`\alpha_i=ih`$. Each antipodal pair defines a 1-Lipschitz distance coordinate.
+
+```math
 F_i(x)=\frac{d_M(x,\gamma(\alpha_i+\pi))-d_M(x,\gamma(\alpha_i))}{2},
-\qquad X_i=F_i/h .
-$$
+\qquad X_i=F_i/h.
+```
 
-На границе имеем $F_i(\gamma(s))=\pi/2-d_{C_{2\pi}}(s,\alpha_i)$. Если $i<j$ и $k=j-i$, то $(X_i,X_j)$ лежит в прямоугольнике $R_{n,k}$, заданном неравенствами $|u-v|\le k$, $|u+v|\le n-k$. По граничной окружности эта пара обходит прямоугольник один раз.
+On the boundary $`F_i(\gamma(s))=\pi/2-d_{C_{2\pi}}(s,\alpha_i)`$. For $`i\lt j`$ and $`k=j-i`$, the pair $`(X_i,X_j)`$ takes values in the rectangle $`R_{n,k}`$ given by $`\lvert u-v\rvert\le k`$ and $`\lvert u+v\rvert\le n-k`$. Its boundary trace traverses the perimeter of $`R_{n,k}`$ once.
 
-**Граничный интеграл.** Рассмотрим форму
+### Boundary integral and comass
 
-$$
-\Omega=\sum_{i<j} f_{ij}(X_i,X_j)\,dF_i\wedge dF_j
-$$
+We use the 2-form
 
-с постоянными на прямоугольных ячейках весами. Если вес — индикатор $I\times J$, то его слагаемое равно $h^2\,dP_I(X_i)\wedge dP_J(X_j)$, где $P_I'=\mathbf 1_I$ и $P_J'=\mathbf 1_J$ почти всюду. По Стоксу и формуле Грина его интеграл равен $h^2\,|R_{n,k}\cap(I\times J)|$. Мы максимизируем сумму этих площадей с весами $f_{ij}$ при условии $|\Omega(e_1,e_2)|\le 1$ для всякого ортонормированного репера. Тогда $\int_M\Omega\le\operatorname{Area}(M)$. Эти координаты, граничный интеграл и наследование коэффициентов между сетками следуют методу Тана. [Тан, §§ 2–5](https://hexagonmath.org/pdf/2611.00218v2) · [Подробный вывод](proof/math_RU.md).
+```math
+\Omega = \sum_{i\lt j} f_{ij}(X_i,X_j)\,dF_i\wedge dF_j,
+```
 
-**Выбор и проверка коэффициентов.** В каждой ячейке $W=(W_{ij})$ — кососимметричная матрица весов. Производные $F_i$ дают векторы $w_i=(a_i,b_i)$ единичного диска. Достаточно найти действительную диагональную матрицу $D$ с $2D+iW\succeq0$ и $\operatorname{tr}D\le1$. Подстановка $z=a+ib$ и его комплексного сопряжения даёт $|\sum_{i<j}W_{ij}\det(w_i,w_j)|\le1$. Мы совместно оптимизировали 747 весов на трёх сетках и сохранили их точные рациональные значения. При удвоении числа пар внутренние коэффициенты наследуются, а веса в крайних полосах выбираются заново.
+with weights that are constant on rectangular cells. For the indicator of a rectangle $`I\times J`$, the summand is $`h^2\,dP_I(X_i)\wedge dP_J(X_j)`$, where $`P_I'`$ and $`P_J'`$ are the respective indicator functions almost everywhere. Stokes' theorem and Green's formula give the integral $`h^2\,\lvert R_{n,k}\cap(I\times J)\rvert`$, where the bars denote area. The boundary data therefore fix the integral on every admissible filling. When the form has comass at most one, this integral gives a lower bound for the Riemannian area. The distance coordinates, boundary integral and inheritance rules follow Tang's method. [Tang, ` 2–5](https://hexagonmath.org/pdf/2611.00218v2) · [Proof details](proof/math_RU.md).
 
-| Антиподальные пары $n$ | Проверено матриц | Граничный интеграл, делённый на $\pi^2$ |
+In a given cell, let $`W`$ be the skew-symmetric matrix of weights. In an orthonormal frame, the derivatives of each $`F_i`$ give a vector $`w_i=(a_i,b_i)`$ in the unit disk. A real diagonal matrix $`D`$ with $`2D+iW\succeq0`$ and $`\mathrm{tr}(D)\le1`$ certifies that
+
+```math
+\left\lvert \sum_{i\lt j} W_{ij}\det(w_i,w_j)\right\rvert\le1 .
+```
+
+This follows by testing the Hermitian inequality on $`z=a+ib`$ and its complex conjugate. We optimized 747 free weights jointly. When a grid is doubled, the interior coefficients are inherited and the weights near the ends of the coordinate range are optimized again.
+
+| Antipodal pairs | Matrices verified | Boundary integral divided by $`\pi^2`$ |
 | ---: | ---: | ---: |
-| 14 | 125 788 | $238641967436387/400000000000000$ |
-| 28 | 29 640 | $67664268715249/112000000000000$ |
-| 56 | 14 590 | $49445171950693/80000000000000$ |
+| 14 | 125,788 | $`238641967436387/400000000000000`$ |
+| 28 | 29,640 | $`67664268715249/112000000000000`$ |
+| 56 | 14,590 | $`49445171950693/80000000000000`$ |
 
-**Граничная поправка.** Уже последняя строка даёт $6{,}100053583714\ldots$. Между соседними опорами вводятся середины $v$ и функции $H_v=(F_v-\pi/2+h/2)_+$. Области $H_v>0$ попарно не пересекаются. В каждой из них к базовой форме добавляется повёрнутая копия $dH_v\wedge\sum_i c_i\,dF_i$. Появляются ещё 56 весов. Расширенную матрицу проверяем по относительным фазам единичных векторов. Обе поправки имеют дерево из 344 листьев, покрывающее все фазы. Для уточнённой поправки $\sum_i c_i-2c_0=595642553/62500000000$. Её граничный вклад равен $\pi^2(\sum_i c_i-2c_0)/112$. Прибавив его к результату базовой формы, получаем $K$. [Доказательство фазовой оценки](proof/phases_RU.md) · [Первый сертификат](proof/boundary.json) · [Уточнённый сертификат](refinement/boundary.json) · [Ход оптимизации](algorithm/SEARCH_RU.md).
+### Boundary correction
 
-## 4. Почему следующий порог требует изменения метода
+The base form gives $`6.100053583714\ldots`$. We add a midpoint $`v`$ to each arc between consecutive anchors and set $`H_v=(F_v-\pi/2+h/2)_+`$. The sets where $`H_v`$ is positive are pairwise disjoint. On each such set we add a rotated copy of $`dH_v\wedge\sum_i c_i\,dF_i`$. The 56 new coefficients yield an enlarged matrix. To certify its comass we cover the space of relative phases of unit vectors by a tree with 344 leaves. For the refined vector, $`\sum_i c_i-2c_0=595642553/62500000000`$. Its contribution is $`\pi^2(\sum_i c_i-2c_0)/112`$. Adding it to the base value gives $`K`$. [Phase proof](proof/phases_RU.md) · [First boundary certificate](proof/boundary.json) · [Refined certificate](refinement/boundary.json) · [Optimization history](algorithm/SEARCH_RU.md).
 
-Для зафиксированных сеток, правил наследования и дисковых ограничений двойственный сертификат ограничивает результат любой совместной настройки 803 коэффициентов величиной $6{,}151468$. Если затем разрешить любое конечное число дальнейших двоичных разбиений дуг с поправками вида $dH_v\wedge\sum_i c_{vi}\,dF_i$, где сумма включает любые более ранние координаты и $c_{vi}$ постоянны на данной дуге, получаем
+## 4. Limits of the construction
 
-$$
-B\le\frac{2500374996914374584623}{4000000000000000000000}\,\pi^2
-=6{,}169428018479975\ldots .
-$$
+For the chosen grids, inheritance rules and disk constraints, a dual certificate bounds the best boundary integral over all 803 coefficients by $`6.151468`$. Even after arbitrarily many further dyadic subdivisions of the boundary arcs, corrections of the form $`dH_v\wedge\sum_i c_{vi}\,dF_i`$ with coefficients constant on each arc and involving any earlier coordinate satisfy
 
-Здесь $B$ — граничный интеграл такой формы с дисковой нормировкой. Геометрический инфимум площадей по-прежнему лежит между нашей нижней оценкой и $2\pi$. [Двойственная задача](proof/dual_RU.md) · [Доказательство для всех глубин двоичного разбиения](proof/dyadic_RU.md).
+```math
+B\le \frac{2500374996914374584623}{4000000000000000000000}\,\pi^2
+=6.169428018479975\ldots .
+```
 
-**Наша ближайшая цель — завершить доказательство гипотезы для произвольного рода.** Промежуточный ориентир — $6{,}2$. Мы изучаем поправки, которые меняют комассу во внутренних ячейках и сохраняют граничный интеграл. В репозитории выписана такая точная 2-форма с зависимостью от трёх координат. Для этого расширения общая оценка $6{,}2$ остаётся открытой. [Трёхкоординатная поправка](proof/three_coordinates_RU.md).
+Here $`B`$ is the boundary integral of a disk-normalized form in this family. The infimum over geometric fillings lies between $`K`$ and $`2\pi`$. [Dual bounds](proof/dual_RU.md) · [Bounds for all dyadic depths](proof/dyadic_RU.md).
 
-## 5. Как воспроизвести вычисления
+**The goal is to complete the proof for arbitrary genus, with $`6.2`$ as the next milestone.** One extension uses exact 2-forms whose coefficients depend on three coordinates. These can change the interior comass while preserving the boundary integral. A uniform $`6.2`$ bound remains open in this extended family. [Three-coordinate correction](proof/three_coordinates_RU.md).
 
-Из корня репозитория обе оценки проверяются одной командой.
+## 5. Reproducing the computations
+
+Run the following command from the repository root.
 
 ```sh
 python verify.py
 ```
 
-Требуется Python 3.10 или новее с включёнными проверками `assert`. На Linux процесс ускоряет предварительная компиляция `c++ -std=c++17 -O3 -shared -fPIC oriented/fastcheck.cpp -o oriented/libfastcheck.so` из каталога `proof`. Для основной проверки достаточно стандартной библиотеки Python. Программа заново перечисляет ячейки, проверяет все 170 018 базовых матриц, оба фазовых дерева первоначальной сборки, двойственные оценки и 344 листа уточнённого сертификата. Итоговая строка содержит `346163855059091/560000000000000 times pi^2 (344 phase leaves)`.
-
-Для второй проверки положительности нужны NumPy и компилятор C++17. Из корня репозитория выполните следующие команды.
+Python 3.10 or later with assertions enabled is sufficient. On Linux, compiling the optional C++17 checker speeds up the matrix tests.
 
 ```sh
-cd proof
-OPENBLAS_NUM_THREADS=1 python check_gram.py bulk-L2.json
-OPENBLAS_NUM_THREADS=1 python check_gram_phase.py bulk-L2.json boundary.json
-OPENBLAS_NUM_THREADS=1 python check_gram_phase.py bulk-L2.json ../refinement/boundary.json
-python check_integer_grid.py bulk-L2.json
-python ../validation/compare.py .
+c++ -std=c++17 -O3 -shared -fPIC proof/oriented/fastcheck.cpp -o proof/oriented/libfastcheck.so
+python verify.py
 ```
 
-Методы Шура и Грама проверяют положительность разными целочисленными алгоритмами. Они используют одно описание базовых ячеек. Перечисление тончайшего уровня дополнительно проверяется обходом целочисленных путей, граничный интеграл — прямым интегрированием вдоль окружности. [Инструкции и протоколы воспроизведения](validation/README.md).
+The checker enumerates the cells, verifies the 170,018 base matrices, the boundary phase trees and the dual bounds, and reports the exact refined coefficient.
 
-| Материалы | Где искать |
+```text
+Verified refined area coefficient: 346163855059091/560000000000000 times pi^2 (344 phase leaves).
+```
+
+An independent check of matrix positivity uses NumPy to propose Gram factors and integer arithmetic to verify the residuals. Both matrix checkers use the same profile cell description. The finest grid is enumerated a second way, and the boundary integral is recomputed directly along the circle. [Commands and logs](validation/README.md).
+
+| Material | Location |
 | --- | --- |
-| Данные и программы для проверки теоремы | [proof/](proof/README.md) |
-| Пройденные этапы численного поиска и их математический смысл | [algorithm/SEARCH_RU.md](algorithm/SEARCH_RU.md) |
-| Исходники поиска, промежуточные массивы, журналы и альтернативные ветви | [computations/](computations/README.md) |
-| Вывод повторной проверки и рациональное сравнение с теоремой 1.1 Тана | [validation/](validation/README.md) |
+| Proof notes, rational certificates and exact checkers | [proof/](proof/README.md) |
+| Refined boundary weights and two independent matrix checks | [refinement/](refinement/README.md) |
+| Numerical optimization and how the coefficients were obtained | [algorithm/](algorithm/SEARCH_RU.md) |
+| Search scripts, intermediate arrays and logs | [computations/](computations/README.md) |
 
-В [каталоге вычислений](computations/FILES.tsv) перечислены 2 899 сохранённых путей. Поисковые скрипты и журналы доступны в основной ветке. Крупные численные массивы распределены между шестью архивами выпуска `gromov-search-data-01.zip` — `gromov-search-data-06.zip` общим объёмом 2,42 ГБ. Для команды `python verify.py` достаточно содержимого основной ветки. [Восстановление полной истории](computations/README.md) · [Контрольные суммы архивов выпуска](computations/RELEASE_SHA256SUMS).
+The computation index lists 2,899 preserved paths. Six archives, named `gromov-search-data-01.zip` through `gromov-search-data-06.zip`, contain the large intermediate arrays. The files tracked in this repository suffice for `python verify.py`. [Data inventory](computations/FILES.tsv) · [Restoring the search data](computations/README.md) · [Archive checksums](computations/RELEASE_SHA256SUMS).
