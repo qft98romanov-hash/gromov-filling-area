@@ -1,0 +1,8 @@
+simplest6.json: 170 classes. rooted boxes checked=29696, largest numerator=12, denominator=12
+ Exact action=323/16; exact area lower bound=(323/576)*pi^2
+simple8.json: 232 classes. rooted boxes checked=270478, largest numerator=552, denominator=552
+ Exact action=976/27; exact area lower bound=(61/108)*pi^2
+cut6_6.json: 170 classes. rooted boxes checked=29696, largest numerator=1113313, denominator=1000002
+ Exact action=27022561/1333336; exact area lower bound=(27022561/48000096)*pi^2
+single18.json: 554 classes. rooted boxes checked=14940850, largest numerator=10000007, denominator=10000007
+ Exact action=1866790926/10000007; exact area lower bound=(103710607/180000126)*pi^2

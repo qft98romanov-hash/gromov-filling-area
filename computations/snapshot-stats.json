@@ -1,0 +1,20 @@
+{
+  "included_paths": 2899,
+  "source_bytes_logical": 13442844817,
+  "aliases": 8,
+  "data_objects": 773,
+  "zstd_frames": 7885,
+  "data_volumes": 108,
+  "volume_bytes": 2416253480,
+  "exclusions": {
+    "runtime / packaging": 146,
+    "previous container archives": 9,
+    "native executable (source retained)": 8
+  },
+  "logical_bytes_including_aliases": 13451127897,
+  "file_kinds": {
+    "source": 1953,
+    "volume": 938,
+    "alias": 8
+  }
+}

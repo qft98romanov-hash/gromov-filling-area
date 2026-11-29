@@ -1,0 +1,32 @@
+prepare 28 238176 35.1
+prepare 56 14590 63.0
+0 True base 6.0990428 norm 1 score 6.0990428 best 6.0990428 cuts 162 time 72.0
+1 False base 6.0995927 norm 1.0011392 score 6.0926521 best 6.0990428 cuts 274 time 77.4
+2 False base 6.099481 norm 1.0008205 score 6.0944803 best 6.0990428 cuts 424 time 83.8
+3 False base 6.099597 norm 1.0005988 score 6.0959469 best 6.0990428 cuts 566 time 90.1
+4 False base 6.0990953 norm 1.0010482 score 6.0927092 best 6.0990428 cuts 739 time 95.9
+5 False base 6.099172 norm 1.0000562 score 6.0988295 best 6.0990428 cuts 911 time 101.9
+6 False base 6.0993365 norm 1.0000768 score 6.098868 best 6.0990428 cuts 1071 time 107.2
+7 False base 6.0994627 norm 1.0001113 score 6.0987842 best 6.0990428 cuts 1224 time 114.3
+8 False base 6.099093 norm 1.0004211 score 6.096526 best 6.0990428 cuts 1393 time 120.1
+9 True base 6.0993365 norm 1.0003585 score 6.0971506 best 6.0990428 cuts 1512 time 147.5
+10 False base 6.099315 norm 1.0002767 score 6.0976277 best 6.0990428 cuts 1643 time 155.5
+11 False base 6.0993827 norm 1.0004888 score 6.0964027 best 6.0990428 cuts 1772 time 163.3
+12 False base 6.0990787 norm 1.0002022 score 6.0978458 best 6.0990428 cuts 1945 time 170.7
+13 False base 6.0991648 norm 1.0000021 score 6.0991522 best 6.0990428 cuts 1211 time 178.4
+14 False base 6.0992886 norm 1.0002019 score 6.0980573 best 6.0990428 cuts 1361 time 186.1
+15 False base 6.0993314 norm 1.0001192 score 6.0986045 best 6.0990428 cuts 1513 time 193.8
+16 False base 6.0990768 norm 1.0001028 score 6.0984497 best 6.0990428 cuts 1687 time 203.0
+17 False base 6.0991279 norm 1.0000024 score 6.0991134 best 6.0990428 cuts 1855 time 211.2
+18 True base 6.0991648 norm 1.0000021 score 6.0991522 best 6.0991522 cuts 2027 time 230.5
+19 False base 6.0996683 norm 1.0022997 score 6.0856728 best 6.0991522 cuts 1172 time 238.4
+20 False base 6.0992002 norm 1.000015 score 6.0991088 best 6.0991522 cuts 1338 time 248.4
+21 False base 6.0992534 norm 1.0000404 score 6.099007 best 6.0991522 cuts 1497 time 256.4
+22 False base 6.0993616 norm 1.0002292 score 6.0979637 best 6.0991522 cuts 1660 time 264.6
+23 False base 6.0994405 norm 1.000224 score 6.0980747 best 6.0991522 cuts 1810 time 271.9
+24 False base 6.0991975 norm 1.0002918 score 6.0974181 best 6.0991522 cuts 1224 time 278.4
+25 False base 6.0992466 norm 1.0000036 score 6.0992248 best 6.0991522 cuts 1394 time 286.8
+26 False base 6.0993535 norm 1.0000279 score 6.0991834 best 6.0991522 cuts 1561 time 292.7
+27 True base 6.0992466 norm 1.00016 score 6.0982708 best 6.0991522 cuts 1705 time 318.8
+28 False base 6.0991934 norm 1.0000027 score 6.0991772 best 6.0991522 cuts 1878 time 325.2
+29 False base 6.0995293 norm 1.002474 score 6.0844764 best 6.0991522 cuts 1193 time 333.6

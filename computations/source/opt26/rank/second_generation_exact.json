@@ -1,0 +1,14 @@
+{
+  "base": "opt26/fuse/verified-primal-final/optimized-L2.json",
+  "base_sha256": "ebf824112b6de67dc7f259aadb5b4b0487455b2be6aed69988d483713b79b9a1",
+  "parent": "opt26/cap/caps/final/joint64.json",
+  "parent_sha256": "7db67d05ed7eb20f13e883e4160dd203b275f5939c8fce9b5aaf33e3d635bb3c",
+  "Q": 1000000000000,
+  "scale": 1,
+  "k": 6,
+  "delta": "3/500000000000",
+  "old_rho": "429159750911459/700000000000000",
+  "rho": "429159750913559/700000000000000",
+  "leaves": 64,
+  "area": 6.050909951981249
+}

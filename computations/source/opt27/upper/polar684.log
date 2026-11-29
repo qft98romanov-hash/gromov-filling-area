@@ -1,0 +1,3 @@
+action 6.085233971229315
+seed [(6.134754067776126, PosixPath('opt27/upper/cut684-upper.json')), (6.138931380104401, PosixPath('opt27/upper/refine-upper.json'))] 38878
+0 bundle 3266 stored 38878 profiles 1166 oldbest 6.134754067776126 exact 6.134416897105447 p 6.134413758343613 sec 38.69279484800063

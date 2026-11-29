@@ -1,0 +1,6 @@
+nonnegative14.json: 346 classes. rooted boxes checked=255746, largest numerator=9999997, denominator=9999998
+ Exact action=3760753759/39999992; exact area lower bound=(537250537/1119999776)*pi^2
+nonnegative28.json: 1578 classes. rooted boxes checked=152916, largest numerator=9999998, denominator=9999998
+ Exact action=4253354049/9999998; exact area lower bound=(607622007/1119999776)*pi^2
+nonnegative56.json: 8648 classes. rooted boxes checked=54324, largest numerator=9999998, denominator=9999998
+ Exact action=9064415892/4999999; exact area lower bound=(323729139/559999888)*pi^2

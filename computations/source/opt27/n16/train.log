@@ -1,0 +1,12 @@
+0 True 5.293462688 5.29346171 0.9999998 1 1.1
+Traceback (most recent call last):
+  File "opt27/n16/train.py", line 60, in <module>
+    v,cc=assess(d,x,full,it);worst=max(worst,v);new+=cc
+         ^^^^^^^^^^^^^^^^^^^
+  File "opt27/n16/train.py", line 44, in assess
+    norms=np.concatenate([norm(d,xx,c) for c in np.array_split(rows,1+len(rows)//280)]);worst=norms.max(); ix=np.flatnonzero(norms>(.9982 if it==0 else .99968));
+                                                                                              ^^^^^^^^^^^
+  File "python-lib/python3.12/site-packages/numpy/_core/_methods.py", line 43, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: zero-size array to reduction operation maximum which has no identity

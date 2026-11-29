@@ -1,0 +1,2 @@
+python check_mix.py all_depth803.json oriented
+python check_block.py dyadic_block8.json

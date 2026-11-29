@@ -1,0 +1,3 @@
+368 free coefficients, 318 rational inequalities
+certified upper bound divided by pi^2 = 17204670228774724502419/28000000000000000000000
+upper bound using pi < 355/113: 6.064404209

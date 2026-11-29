@@ -1,0 +1,2 @@
+cross candidate JF b 346159071878591/560000000000000 6.10080910587491
+FROZEN PASED {'base': 'opt27/joint/m4/certF/bulk-L2.json', 'source': 'opt27/tang/JFb.json', 'n': 197, 'extra': '2143411187/250000000000', 'rho': '346159071878591/560000000000000', 'value': 6.10080910587491, 'gram': 'Exact integer Gram-residual positivity 197\n', 'sha256': 'b19d1c453daa7254ea8a334da8aac52d0c597acf78c7920eeb21444e6770672a'}

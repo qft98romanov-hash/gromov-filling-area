@@ -1,0 +1,29 @@
+28 0 0.9997656503713443 time 0.6
+28 960 0.9997900110698715 time 4.2
+28 1920 0.9979108271488883 time 7.7
+28 2880 0.9997471342454337 time 11.4
+28 3840 0.9852317581500741 time 14.6
+28 4800 0.9893174358890515 time 17.5
+28 5760 0.9828299464664629 time 20.4
+DONE 28 [0.90873494 0.98596294 0.99217771 0.9956415  0.99935844 0.99982712]
+Traceback (most recent call last):
+  File "opt27/wide/improved_diag.py", line 5, in <module>
+    src=np.load(f'patterns{n}-{b}.npz') if n==28 else np.load(BASE/'data2.npz');rr=src['rr'];p=cur[f'p{idx}'];old=cur[f'd{idx}'];j,k=np.triu_indices(n,1);ii=np.arange(n);out=[];alltr=[]
+                                                                                               ~~~^^^^^^^^^^^
+  File "python-lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 257, in __getitem__
+    return format.read_array(
+           ^^^^^^^^^^^^^^^^^^
+  File "python-lib/python3.12/site-packages/numpy/lib/_format_impl.py", line 869, in read_array
+    data = _read_bytes(fp, read_size, "array data")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "python-lib/python3.12/site-packages/numpy/lib/_format_impl.py", line 1013, in _read_bytes
+    r = fp.read(size - len(data))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "python-lib/python3.12/zipfile/__init__.py", line 1008, in read
+    data = self._read1(n)
+           ^^^^^^^^^^^^^^
+  File "python-lib/python3.12/zipfile/__init__.py", line 1098, in _read1
+    self._update_crc(data)
+  File "python-lib/python3.12/zipfile/__init__.py", line 1026, in _update_crc
+    raise BadZipFile("Bad CRC-32 for file %r" % self.name)
+zipfile.BadZipFile: Bad CRC-32 for file 'p2.npy'

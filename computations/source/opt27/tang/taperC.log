@@ -1,0 +1,6 @@
+Iteration limit reached    (Exit mode 9)
+            Current function value: -0.013938503634690722
+            Iterations: 170
+            Function evaluations: 684
+            Gradient evaluations: 171
+NUM False -0.013938503634690722 initial 0.013938498996000005 amin -1.0137015727255973e-07 a 1.1101047767117702e-09 area 6.071022146127568

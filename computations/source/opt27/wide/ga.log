@@ -1,0 +1,7 @@
+symmetric 0 self 1462 no t in explicit 9078
+14 53538 worst 1.0000000000000002
+28 29640 worst 0.9998935004003981
+56 14590 worst 0.9999478515967842
+largest parent pure values [(np.int64(266), np.float64(0.9998935), np.float64(0.99982701), np.False_), (np.int64(1146), np.float64(0.99988145), np.float64(0.99981018), np.False_), (np.int64(295), np.float64(0.99987078), np.float64(0.99929217), np.False_), (np.int64(5860), np.float64(0.99986419), np.float64(1.0), np.True_), (np.int64(297), np.float64(0.99986134), np.float64(0.99969998), np.False_), (np.int64(1143), np.float64(0.99985846), np.float64(0.99973442), np.False_), (np.int64(519), np.float64(0.99985334), np.float64(0.99984412), np.False_), (np.int64(1160), np.float64(0.99985145), np.float64(0.99982168), np.False_), (np.int64(5854), np.float64(0.99984584), np.float64(1.0), np.True_), (np.int64(302), np.float64(0.99984471), np.float64(0.99969998), np.False_), (np.int64(1833), np.float64(0.99984412), np.float64(0.99986419), np.False_), (np.int64(1103), np.float64(0.99984285), np.float64(0.99984412), np.False_), (np.int64(299), np.float64(0.99984077), np.float64(0.99969998), np.False_), (np.int64(1074), np.float64(0.99983604), np.float64(0.99984412), np.False_), (np.int64(5193), np.float64(0.99983478), np.float64(1.0), np.True_)]
+pure 1.0000000000000002 0.9998935004003981 0.9999478515967842 coupled 0.9999320948723376 candidates total max 1.0000000000000002
+close rows one parent 0 among them strong 0 genuine gain for potentially high 9

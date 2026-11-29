@@ -1,0 +1,2 @@
+cross candidate JE -tree 123613552056131/200000000000000 6.1000842870373955
+FROZEN PASED {'base': 'opt27/joint/m4/certE/bulk-L2.json', 'source': 'opt27/tang/JE-tree.json', 'n': 197, 'extra': '1204497381/200000000000', 'rho': '123613552056131/200000000000000', 'value': 6.1000842870373955, 'gram': 'Exact integer Gram-residual positivity 197\n', 'sha256': '6e83c555361e17d5c6535bf349200ffb9ca6c833d09378e21332772c75cab266'}

@@ -1,0 +1,84 @@
+34611327334081902959599/56000000000000000000000 6.100001938999984
+done 0 50 of 56 open children 264 sec 13
+depth 0 checked 56 next 264 worst parent 1.0010860826423027 sec 14
+done 1 50 of 264 open children 144 sec 27
+done 1 100 of 264 open children 216 sec 37
+done 1 150 of 264 open children 272 sec 45
+done 1 200 of 264 open children 368 sec 57
+done 1 250 of 264 open children 368 sec 65
+depth 1 checked 264 next 368 worst parent 1.0010084307574285 sec 67
+done 2 50 of 368 open children 128 sec 78
+done 2 100 of 368 open children 312 sec 91
+done 2 150 of 368 open children 376 sec 104
+done 2 200 of 368 open children 424 sec 114
+done 2 250 of 368 open children 504 sec 126
+done 2 300 of 368 open children 504 sec 136
+done 2 350 of 368 open children 528 sec 148
+depth 2 checked 368 next 536 worst parent 1.0009254090954935 sec 152
+done 3 50 of 536 open children 48 sec 163
+done 3 100 of 536 open children 176 sec 182
+done 3 150 of 536 open children 296 sec 205
+done 3 200 of 536 open children 448 sec 223
+done 3 250 of 536 open children 584 sec 238
+done 3 300 of 536 open children 744 sec 254
+done 3 350 of 536 open children 896 sec 268
+done 3 400 of 536 open children 920 sec 279
+done 3 450 of 536 open children 960 sec 289
+done 3 500 of 536 open children 1008 sec 301
+depth 3 checked 536 next 1008 worst parent 1.0007715652330236 sec 306
+done 4 50 of 1008 open children 104 sec 318
+done 4 100 of 1008 open children 344 sec 331
+done 4 150 of 1008 open children 432 sec 339
+done 4 200 of 1008 open children 608 sec 347
+done 4 250 of 1008 open children 664 sec 353
+done 4 300 of 1008 open children 696 sec 358
+done 4 350 of 1008 open children 816 sec 364
+done 4 400 of 1008 open children 992 sec 372
+done 4 450 of 1008 open children 1064 sec 377
+done 4 500 of 1008 open children 1264 sec 386
+done 4 550 of 1008 open children 1400 sec 393
+done 4 600 of 1008 open children 1424 sec 399
+done 4 650 of 1008 open children 1488 sec 405
+done 4 700 of 1008 open children 1504 sec 409
+done 4 750 of 1008 open children 1536 sec 412
+done 4 800 of 1008 open children 1624 sec 418
+done 4 850 of 1008 open children 1664 sec 423
+done 4 900 of 1008 open children 1688 sec 428
+done 4 950 of 1008 open children 1688 sec 434
+done 4 1000 of 1008 open children 1688 sec 438
+depth 4 checked 1008 next 1688 worst parent 1.0007428898705117 sec 439
+done 5 50 of 1688 open children 80 sec 444
+done 5 100 of 1688 open children 128 sec 448
+done 5 150 of 1688 open children 248 sec 453
+done 5 200 of 1688 open children 328 sec 459
+done 5 250 of 1688 open children 512 sec 464
+done 5 300 of 1688 open children 592 sec 468
+done 5 350 of 1688 open children 704 sec 472
+done 5 400 of 1688 open children 704 sec 476
+done 5 450 of 1688 open children 720 sec 478
+done 5 500 of 1688 open children 736 sec 481
+done 5 550 of 1688 open children 760 sec 483
+done 5 600 of 1688 open children 928 sec 487
+done 5 650 of 1688 open children 984 sec 489
+done 5 700 of 1688 open children 1024 sec 492
+done 5 750 of 1688 open children 1072 sec 494
+done 5 800 of 1688 open children 1152 sec 497
+done 5 850 of 1688 open children 1216 sec 501
+done 5 900 of 1688 open children 1264 sec 504
+done 5 950 of 1688 open children 1296 sec 507
+done 5 1000 of 1688 open children 1336 sec 509
+done 5 1050 of 1688 open children 1424 sec 512
+done 5 1100 of 1688 open children 1528 sec 515
+done 5 1150 of 1688 open children 1680 sec 518
+done 5 1200 of 1688 open children 1760 sec 521
+done 5 1250 of 1688 open children 1912 sec 524
+done 5 1300 of 1688 open children 1968 sec 527
+done 5 1350 of 1688 open children 2040 sec 530
+done 5 1400 of 1688 open children 2136 sec 533
+done 5 1450 of 1688 open children 2176 sec 536
+done 5 1500 of 1688 open children 2240 sec 539
+done 5 1550 of 1688 open children 2248 sec 542
+done 5 1600 of 1688 open children 2280 sec 546
+done 5 1650 of 1688 open children 2312 sec 549
+depth 5 checked 1688 next 2376 worst parent 1.0005882160641444 sec 552
+unresolved 2376

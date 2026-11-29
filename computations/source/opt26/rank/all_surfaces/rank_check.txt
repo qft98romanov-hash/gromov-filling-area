@@ -1,0 +1,4 @@
+n12.json boxes 265720 patterns 5659 planarity checks 27 original rho 707330689/1200000372 rank-two rho 707330689/1199990400
+n24.json boxes 5200 patterns 1134 planarity checks 6 original rho 1435638989/2400000744 rank-two rho 1435638989/2399980800
+n48.json boxes 8120 patterns 1808 planarity checks 14 original rho 1439618345/2400000744 rank-two rho 287923669/479996160
+Final bound: area >= (287923669/479996160) * pi^2

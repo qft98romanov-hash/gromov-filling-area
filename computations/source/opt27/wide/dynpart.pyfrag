@@ -1,0 +1,36 @@
+# Coupled geometry for both inherited levels.
+def read_graph(n):
+ q=np.load(r/f'graph{n}.npz');idx=q['indices'];K=len(idx);dat=np.memmap(r/f'graph{n}.bin','u1',mode='r',shape=(K,(K+7)//8));return idx,q['core'],dat
+Gs=[read_graph(n) for n in (14,28)]
+for d in D: d.cache=np.zeros(d.m);d.fwd={}
+
+def neigh(x,rows,graph):
+ idx,core,M=graph;ww=x[idx];K=len(idx);rem=(1<<K)-1;pn=np.full(K,-1,np.int32);nn=np.zeros(K)
+ for ii in np.argsort(ww)[::-1]:
+  test=int.from_bytes(M[ii],'little')&rem;rem^=test
+  if test:
+   aa=np.frombuffer(test.to_bytes((K+7)//8,'little'),np.uint8);js=np.flatnonzero(np.unpackbits(aa,bitorder='little')[:K]);nn[js]=ww[ii];pn[js]=idx[ii]
+  if rem==0:break
+ return idx,nn,pn
+
+def aggregates(d):
+ if d.l==2:return np.arange(d.m),np.full(d.m,-1,np.int32),d.cache
+ ix,nn,pn=neigh(d.cache,None,Gs[d.l]);core=Gs[d.l][1] if d.l==1 else np.zeros(len(ix),bool);sing=core&(d.cache[ix]>=nn);xv=(d.cache[ix]+nn)*.5;xv[pn<0]=0;xv[sing]=d.cache[ix[sing]];pn[sing]=-1
+ return ix,pn,xv
+
+def coupled_assess(d,x,full,it):
+ xx=np.r_[x,0][d.ids]*d.mult;rs=np.arange(d.m) if full else d.active;d.cache[rs]=np.concatenate([norm(d,xx,c) for c in np.array_split(rs,1+len(rs)//280)]);ii,jj,cost=aggregates(d);sort=np.argsort(cost);pick=sort[-90:];extra=sort[cost[sort]>.9973][:-90];
+ if len(extra):pick=np.r_[pick,rng.choice(extra,min(60,len(extra)),replace=False)]
+ other=jj[pick];rows=np.unique(np.r_[ii[pick],other[other>=0]]);new=[]
+ for rs in np.array_split(rows,max(1,(len(rows)+63)//64)):
+  H=matrices(d,xx,rs);dc,pr=optimal(d,H,d.d[rs]*d.cache[rs,None]);s=dc.sum(1);sel=s<d.cache[rs];d.d[rs[sel]]=dc[sel]/s[sel,None];d.cache[rs[sel]]=s[sel];ppt=d.rr[rs];a=np.zeros((len(rs),nv+1));np.add.at(a,(np.arange(len(rs))[:,None],d.ids[ppt]),pr*d.mult[ppt]);
+  for row,grad in zip(rs,a[:,:-1]):d.fwd[int(row)]=grad.copy()
+ for i,j in zip(ii[pick],jj[pick]):
+  g=d.fwd[int(i)] if j<0 else .5*(d.fwd[int(i)]+d.fwd[int(j)]);
+  if g@x>(.997 if it==0 else .99965):new.append(g)
+ if full:
+  ii,jj,cost=aggregates(d)
+  sd=np.argsort(cost);sel=sd[cost[sd]>.9979];extra=sel[:-850];hs=sel[-850:];xxs=rng.choice(extra,min(560,len(extra)),replace=False) if len(extra) else [];q=np.unique(np.r_[hs,np.array(xxs,int)]);j=jj[q];d.active=np.unique(np.r_[ii[q],j[j>=0],rows]);
+ else:
+  orignew=cost.copy();orignew[pick]=.5*(d.cache[ii[pick]]+d.cache[np.maximum(0,jj[pick])]);sing=jj[pick]<0;orignew[pick[sing]]=d.cache[ii[pick[sing]]];cost=orignew
+ return cost.max(),[np.asarray(new)] if new else []

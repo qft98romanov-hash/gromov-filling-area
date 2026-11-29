@@ -1,0 +1,39 @@
+{
+  "oriented": {
+    "certificate": "joint_fixed-L2.json",
+    "area_over_pi_squared": "343228602407017393709/560036799000000000000",
+    "levels": [
+      [
+        14,
+        4506
+      ],
+      [
+        28,
+        402
+      ],
+      [
+        56,
+        563
+      ]
+    ],
+    "cap": "joint_fixed_cap.json"
+  },
+  "all_surfaces": {
+    "certificate": "n48.json",
+    "area_over_pi_squared": "287923669/479996160",
+    "levels": [
+      [
+        12,
+        5659
+      ],
+      [
+        24,
+        1134
+      ],
+      [
+        48,
+        1808
+      ]
+    ]
+  }
+}

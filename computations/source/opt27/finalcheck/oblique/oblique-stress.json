@@ -1,0 +1,33 @@
+{
+  "baseline": 1.0000000000000007,
+  "old": [
+    0.8,
+    3,
+    -8.533380111530906e-05,
+    0.9999856601420292,
+    1.4339857971279457e-05
+  ],
+  "fixed_dir_max": [
+    1.0000217827720443,
+    1705,
+    [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false
+    ]
+  ],
+  "patterns": 3630,
+  "best_lam": -3.760512497581758e-05,
+  "best": 0.9999887169258271
+}

@@ -1,0 +1,11 @@
+action 6.085233971229315
+seed [(6.125830541229066, PosixPath('opt27/upper/speed684-upper.json')), (6.132742501956316, PosixPath('opt27/upper/cut684-upper.json'))] 10313
+0 bundle 3463 stored 10313 profiles 1363 oldbest 6.125830541229066 exact 6.125708796918682 p 6.125706442269046 sec 10.097690922000766
+Traceback (most recent call last):
+  File "opt27/upper/lean684.py", line 104, in <module>
+    hist=np.unique(np.r_[hist,np.asarray(detached,int)]);del AA,A;trim()
+                                                                  ^^^^^^
+  File "opt27/upper/lean684.py", line 24, in trim
+    def trim():gc.collect();ctypes.CDLL(None).malloc_trim(0)
+               ^^^^^^^^^^
+AttributeError: 'collections.defaultdict' object has no attribute 'collect'

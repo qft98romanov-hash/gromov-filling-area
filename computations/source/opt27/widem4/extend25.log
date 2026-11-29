@@ -1,0 +1,13 @@
+new coeffs 79 action 37.18725943981885 6.095680619669717 maxbase [np.float64(0.999999550167383), np.float64(0.9997146385412311), np.float64(0.9997028604602984)] elapsed 17.67567748300098
+enumerated 0 unique count signatures 1935 elapsed 25.4
+enumerated 20000 unique count signatures 13903 elapsed 28.0
+enumerated 40000 unique count signatures 23531 elapsed 31.2
+enumerated 60000 unique count signatures 40237 elapsed 34.5
+enumerated 80000 unique count signatures 55948 elapsed 37.4
+enumerated 100000 unique count signatures 63993 elapsed 41.4
+enumerated 120000 unique count signatures 77941 elapsed 44.4
+enumerated 140000 unique count signatures 88827 elapsed 47.4
+enumerated 160000 unique count signatures 103461 elapsed 50.6
+enumerated 180000 unique count signatures 116559 elapsed 54.0
+enumerated 200000 unique count signatures 129829 elapsed 57.2
+enumerated 220000 unique count signatures 142188 elapsed 60.2

@@ -1,0 +1,2 @@
+triangle16.json: 441 classes. rooted boxes checked=353657, largest numerator=11026698, denominator=10000006
+ Exact action=747783381/5000003; exact area lower bound=(747783381/1280000768)*pi^2

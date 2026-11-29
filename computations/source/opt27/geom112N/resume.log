@@ -1,0 +1,17 @@
+initial 2376 cases [0, 1]
+6 500 of 2376 next 512 sec 29
+6 1000 of 2376 next 960 sec 47
+6 1500 of 2376 next 1400 sec 59
+6 2000 of 2376 next 1976 sec 72
+finished 2376 next 2272 worst 1.0003683035358752 sec 82
+7 500 of 2272 next 328 sec 95
+7 1000 of 2272 next 640 sec 105
+7 1500 of 2272 next 832 sec 115
+7 2000 of 2272 next 1224 sec 125
+finished 2272 next 1384 worst 1.0002573745142223 sec 130
+8 500 of 1384 next 136 sec 141
+8 1000 of 1384 next 408 sec 151
+finished 1384 next 488 worst 1.0001272757935384 sec 158
+finished 488 next 32 worst 1.0000416855175263 sec 167
+finished 32 next 0 worst 0.9999979233992367 sec 168
+COMPLETE

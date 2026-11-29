@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.so
+/venv/
+/.venv/
+/computations/volumes/
+/computations/recovered_all/
+/computations/recovered_one/
+/gromov-search-data-*.zip

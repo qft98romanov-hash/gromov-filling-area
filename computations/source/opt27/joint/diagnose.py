@@ -1,0 +1,7 @@
+from pathlib import Path
+import sys,time,json,ctypes
+import numpy as np
+from types import SimpleNamespace
+here=Path(__file__).resolve().parent;root=here.parents[1]/'opt26'/'fuse';case=np.load(sys.argv[1]);x=case['x'];nv=len(x);lib=ctypes.CDLL(str(root/'angles.so')).angles;ip=lambda x:x.ctypes.data_as(ctypes.c_void_p);lib.argtypes=[ctypes.c_int,ctypes.c_int,ctypes.c_void_p,ctypes.c_void_p,ctypes.c_void_p,ctypes.c_int,ctypes.c_int,ctypes.c_longlong,ctypes.c_void_p]
+for level in range(3):
+ s=np.load(root/f'data{level}.npz');d=SimpleNamespace(**dict(s));n=int(d.n);j,k=np.triu_indices(n,1);w=np.r_[x,0][np.where(d.ids<0,nv,d.ids)]*np.where(d.den>0,1./np.maximum(1,d.den),0.);dd=case['d'+str(level)];H=np.zeros((len(d.rr),n,n),dtype=complex);H[:,j,k]=.5j*w[d.rr];H+=H.conj().transpose(0,2,1);qq=1/np.sqrt(dd);e,U=np.linalg.eigh(H*qq[:,:,None]*qq[:,None,:]);sdp=-e[:,0];ii=np.where(sdp>.996)[0];a=np.ascontiguousarray(d.rr[ii]);v=np.ascontiguousarray(U[ii,:,0]);arr=np.zeros((len(ii),n,2),dtype=np.int32);lib(len(ii),n,ip(a),ip(w),ip(v),22,135,66981,ip(arr));xx,yy=arr.transpose(2,0,1)/1e5;rr=np.sum((xx[:,j]*yy[:,k]-yy[:,j]*xx[:,k])*w[a],axis=1);ix=np.flatnonzero((sdp[ii]>.9997)&(rr<.9985)); print('level',level,'near',len(ii),'serious slack',len(ix),[(int(ii[z]),round(float(sdp[ii[z]]),5),round(float(rr[z]),5)) for z in ix[:40]],flush=True); print('close both',np.count_nonzero((sdp[ii]>.9998)&(rr>.9997)),'nearS',np.sum(sdp[ii]>.9998));np.savez(here/f'diag{level}.npz',id=ii,sdp=sdp[ii],disk=rr)
