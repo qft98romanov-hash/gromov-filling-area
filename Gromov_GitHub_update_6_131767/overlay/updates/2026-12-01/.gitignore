@@ -1,0 +1,6 @@
+# Generated native kernels and the optional multi-gigabyte source replay.
+*.dylib
+*.dll
+/source_replay/elliott_source_snapshot.zip
+/source_replay/gromov-filling-area-lean-*/
+/source_replay/.venv-source/

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "scope": "Full inherited 48-pair norm certificate, all profiles, unchanged budget.",
+  "ratio": "9316967/15061824",
+  "internal_budget": "78447/8",
+  "outer_profiles": 70538472,
+  "inner_profiles": 573310,
+  "first_kernel": "sparseneighbor48.cpp from pinned original supplement",
+  "fallback_kernel": "verify48.cpp from pinned original supplement",
+  "seconds": 1242.0614190101624,
+  "completed_at_utc": "2026-12-01T17:13:44Z"
+}

@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "scope": "New lower-bound certificates, exact source-table identity and local construction upper bounds; full original norm replay is recorded separately.",
+  "source_table_canonical_sha256": "eee5b1b62d0b935ef7312d7ac1eef61bb2c43cce9a9f9c11a5dabb36391bf1c2",
+  "initial_midpoint": {
+    "passed": true,
+    "integer_matrix_dimension": 97,
+    "matrix_scale": 16066380800000000000000000,
+    "min_checked_pivot": 174065940941609,
+    "trace": "19999999999999993/20000000000000000",
+    "score": "112377767267857/50000000000000000",
+    "gain_pi_squared": "112377767267857/9600000000000000000",
+    "bound_pi_squared": "3742709388437592936178201/6024892800000000000000000",
+    "bound_decimal": 6.131073577296202,
+    "gain_decimal": 0.00011553376108452469
+  },
+  "phase": {
+    "passed": true,
+    "leaves": 6784,
+    "splits": 969,
+    "max_depth": 10,
+    "max_conditional_budget": "1347736501871291659/1347745705099264000",
+    "min_checked_pivot": null,
+    "integer_method": "phase_int128.so rounded Schur; first 16 leaves also standard Python",
+    "score": "10601965722871/673872852549632",
+    "gain_pi_squared": "10601965722871/129383587689529344",
+    "bound_pi_squared": "80383159508049143/129383587689529344",
+    "gain_decimal": 0.000808736327591526,
+    "bound_decimal": 6.1317667798627085
+  },
+  "refined": {
+    "passed": true,
+    "parent_phase_leaves": 6784,
+    "parent_norm_bound": "1347736501871291659/1347745705099264000",
+    "exact_norm_increment": "9203227972341/1347745705099264000",
+    "resulting_norm_bound": "1",
+    "score": "21213134673714341/1347745705099264000",
+    "gain_pi_squared": "21213134673714341/258767175379058688000",
+    "bound_pi_squared": "160766328219326258341/258767175379058688000",
+    "bound_decimal_approx": 6.131767130881802,
+    "gain_decimal_approx": 0.0008090873466849137,
+    "scope": "fixed Elliott base plus midpoint columns; requires 192 antipodal pairs"
+  },
+  "boundary_flux": {
+    "passed_nonnegative": true,
+    "minimum_halfgrid_numerator": 0,
+    "minimum_midpoint_numerator": 226438608097575989562166528,
+    "checked_points_per_old_bin": [
+      "a",
+      "a+1/2",
+      "a+1"
+    ],
+    "proof_of_sufficiency": "the boundary row flux is affine between consecutive half-grid points",
+    "row_flux_denominator": 433067914393785544474624000,
+    "negative_bins": [],
+    "midpoint_row_sign": "nonnegative because midpoint score is nonnegative",
+    "consequence": "absolute coarea boundary action equals the signed boundary action"
+  },
+  "bound_decimal_interval": [
+    "6.1317671308818020905023514847203752927492",
+    "6.1317671308818020905023514847203752927493"
+  ],
+  "gain_decimal_interval": [
+    "0.0008090873466849137540502320218918046045",
+    "0.0008090873466849137540502320218918046046"
+  ],
+  "dyadic_upper_limits": {
+    "schema": "fixed-base-triangular-dyadic-upper-v1",
+    "initial_antipodal_pairs": 96,
+    "base_coefficient_of_pi_squared": "2395288871/3855931392",
+    "first_generation_score_upper": "187303200707305094843269520085186747453217/5020744000010041488000005020744000000000000",
+    "finite_generation_tail_coefficient": "1/192",
+    "finite_generation_formula": "For K>=1, upper coefficient = uniform_upper_coefficient - tail_coefficient * 2**(1-K).",
+    "linear": {
+      "uniform_upper_coefficient_of_pi_squared": "604030264951914991018343873363046936747453217/963982848001927965696000963982848000000000000",
+      "decimal_interval": [
+        "6.1842799109104776098880896743743460393234",
+        "6.1842799109104776098880896743743460393235"
+      ],
+      "strict_display_bound": "6.184280",
+      "excludes_6_2": true
+    },
+    "absolute": {
+      "uniform_upper_coefficient_of_pi_squared": "1212893970703132718429844482226752686747453217/1927965696003855931392001927965696000000000000",
+      "decimal_interval": [
+        "6.2090231668118044694579584374941030508971",
+        "6.2090231668118044694579584374941030508972"
+      ],
+      "strict_display_bound": "6.209024",
+      "excludes_6_2": false,
+      "strictly_below_two_pi": true
+    }
+  },
+  "independent_halfgrid_flux_passed": true,
+  "original_source_replay": {
+    "status": "PASS",
+    "total_profile_obligations": 117538755,
+    "manifest": "source_replay/replay_manifest.json",
+    "note": "Recorded fresh full replay; verify_all itself checks the new certificates."
+  },
+  "extended_checks": true,
+  "elapsed_seconds": 42.47629737854004
+}

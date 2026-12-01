@@ -1,0 +1,1157 @@
+{
+  "status": "PASS",
+  "n": 96,
+  "m": 96,
+  "nodes": 9216,
+  "cosine_scale": 1048576,
+  "sha256_npy": "f937b0701b143d5f3bfda1e7fafd2cc379b53b3f74a0c746bd84532658b4224c",
+  "nontrivial_blocks": [
+    {
+      "parity": "even",
+      "k": 1,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 58929165906128
+    },
+    {
+      "parity": "even",
+      "k": 2,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 59100077278880
+    },
+    {
+      "parity": "even",
+      "k": 3,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 59384091018584
+    },
+    {
+      "parity": "even",
+      "k": 4,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 59780012829296
+    },
+    {
+      "parity": "even",
+      "k": 5,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 60286165614584
+    },
+    {
+      "parity": "even",
+      "k": 6,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 60900338656424
+    },
+    {
+      "parity": "even",
+      "k": 7,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 61619940078512
+    },
+    {
+      "parity": "even",
+      "k": 8,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 62441869793504
+    },
+    {
+      "parity": "even",
+      "k": 9,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 63362595734672
+    },
+    {
+      "parity": "even",
+      "k": 10,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 64378204677008
+    },
+    {
+      "parity": "even",
+      "k": 11,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 65484326005568
+    },
+    {
+      "parity": "even",
+      "k": 12,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 66676233357680
+    },
+    {
+      "parity": "even",
+      "k": 13,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 67948819212392
+    },
+    {
+      "parity": "even",
+      "k": 14,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 69296620301024
+    },
+    {
+      "parity": "even",
+      "k": 15,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 70713893838824
+    },
+    {
+      "parity": "even",
+      "k": 16,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 72194566703864
+    },
+    {
+      "parity": "even",
+      "k": 17,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 73732286258144
+    },
+    {
+      "parity": "even",
+      "k": 18,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 75320445758144
+    },
+    {
+      "parity": "even",
+      "k": 19,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 76952285997032
+    },
+    {
+      "parity": "even",
+      "k": 20,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 78620819073008
+    },
+    {
+      "parity": "even",
+      "k": 21,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 80318853799856
+    },
+    {
+      "parity": "even",
+      "k": 22,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 82039148170256
+    },
+    {
+      "parity": "even",
+      "k": 23,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 83774358534680
+    },
+    {
+      "parity": "even",
+      "k": 24,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 85517014190840
+    },
+    {
+      "parity": "even",
+      "k": 25,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 87259669847000
+    },
+    {
+      "parity": "even",
+      "k": 26,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 88994880211424
+    },
+    {
+      "parity": "even",
+      "k": 27,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 90715174581824
+    },
+    {
+      "parity": "even",
+      "k": 28,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 92413209308672
+    },
+    {
+      "parity": "even",
+      "k": 29,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 94081742384648
+    },
+    {
+      "parity": "even",
+      "k": 30,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 95713582623536
+    },
+    {
+      "parity": "even",
+      "k": 31,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 97301742123536
+    },
+    {
+      "parity": "even",
+      "k": 32,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 98839461677816
+    },
+    {
+      "parity": "even",
+      "k": 33,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 100320134542856
+    },
+    {
+      "parity": "even",
+      "k": 34,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 101737408080656
+    },
+    {
+      "parity": "even",
+      "k": 35,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 103085209169288
+    },
+    {
+      "parity": "even",
+      "k": 36,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 104357795024000
+    },
+    {
+      "parity": "even",
+      "k": 37,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 105549702376112
+    },
+    {
+      "parity": "even",
+      "k": 38,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 106655823704672
+    },
+    {
+      "parity": "even",
+      "k": 39,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 107671432647008
+    },
+    {
+      "parity": "even",
+      "k": 40,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 108592158588176
+    },
+    {
+      "parity": "even",
+      "k": 41,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 109414088303168
+    },
+    {
+      "parity": "even",
+      "k": 42,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 110133689725256
+    },
+    {
+      "parity": "even",
+      "k": 43,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 110747862767096
+    },
+    {
+      "parity": "even",
+      "k": 44,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 111254015552384
+    },
+    {
+      "parity": "even",
+      "k": 45,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 111649937363096
+    },
+    {
+      "parity": "even",
+      "k": 46,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 111933951102800
+    },
+    {
+      "parity": "even",
+      "k": 47,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 112104862475552
+    },
+    {
+      "parity": "even",
+      "k": 48,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 72633405235832
+    },
+    {
+      "parity": "even",
+      "k": 49,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 112104862475552
+    },
+    {
+      "parity": "even",
+      "k": 50,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 111933951102800
+    },
+    {
+      "parity": "even",
+      "k": 51,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 111649937363096
+    },
+    {
+      "parity": "even",
+      "k": 52,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 111254015552384
+    },
+    {
+      "parity": "even",
+      "k": 53,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 110747862767096
+    },
+    {
+      "parity": "even",
+      "k": 54,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 110133689725256
+    },
+    {
+      "parity": "even",
+      "k": 55,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 109414088303168
+    },
+    {
+      "parity": "even",
+      "k": 56,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 108592158588176
+    },
+    {
+      "parity": "even",
+      "k": 57,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 107671432647008
+    },
+    {
+      "parity": "even",
+      "k": 58,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 106655823704672
+    },
+    {
+      "parity": "even",
+      "k": 59,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 105549702376112
+    },
+    {
+      "parity": "even",
+      "k": 60,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 104357795024000
+    },
+    {
+      "parity": "even",
+      "k": 61,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 103085209169288
+    },
+    {
+      "parity": "even",
+      "k": 62,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 101737408080656
+    },
+    {
+      "parity": "even",
+      "k": 63,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 100320134542856
+    },
+    {
+      "parity": "even",
+      "k": 64,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 98839461677816
+    },
+    {
+      "parity": "even",
+      "k": 65,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 97301742123536
+    },
+    {
+      "parity": "even",
+      "k": 66,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 95713582623536
+    },
+    {
+      "parity": "even",
+      "k": 67,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 94081742384648
+    },
+    {
+      "parity": "even",
+      "k": 68,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 92413209308672
+    },
+    {
+      "parity": "even",
+      "k": 69,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 90715174581824
+    },
+    {
+      "parity": "even",
+      "k": 70,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 88994880211424
+    },
+    {
+      "parity": "even",
+      "k": 71,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 87259669847000
+    },
+    {
+      "parity": "even",
+      "k": 72,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 85517014190840
+    },
+    {
+      "parity": "even",
+      "k": 73,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 83774358534680
+    },
+    {
+      "parity": "even",
+      "k": 74,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 82039148170256
+    },
+    {
+      "parity": "even",
+      "k": 75,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 80318853799856
+    },
+    {
+      "parity": "even",
+      "k": 76,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 78620819073008
+    },
+    {
+      "parity": "even",
+      "k": 77,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 76952285997032
+    },
+    {
+      "parity": "even",
+      "k": 78,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 75320445758144
+    },
+    {
+      "parity": "even",
+      "k": 79,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 73732286258144
+    },
+    {
+      "parity": "even",
+      "k": 80,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 72194566703864
+    },
+    {
+      "parity": "even",
+      "k": 81,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 70713893838824
+    },
+    {
+      "parity": "even",
+      "k": 82,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 69296620301024
+    },
+    {
+      "parity": "even",
+      "k": 83,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 67948819212392
+    },
+    {
+      "parity": "even",
+      "k": 84,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 66676233357680
+    },
+    {
+      "parity": "even",
+      "k": 85,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 65484326005568
+    },
+    {
+      "parity": "even",
+      "k": 86,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 64378204677008
+    },
+    {
+      "parity": "even",
+      "k": 87,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 63362595734672
+    },
+    {
+      "parity": "even",
+      "k": 88,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 62441869793504
+    },
+    {
+      "parity": "even",
+      "k": 89,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 61619940078512
+    },
+    {
+      "parity": "even",
+      "k": 90,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 60900338656424
+    },
+    {
+      "parity": "even",
+      "k": 91,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 60286165614584
+    },
+    {
+      "parity": "even",
+      "k": 92,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 59780012829296
+    },
+    {
+      "parity": "even",
+      "k": 93,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 59384091018584
+    },
+    {
+      "parity": "even",
+      "k": 94,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 59100077278880
+    },
+    {
+      "parity": "even",
+      "k": 95,
+      "rounding_operator_bound": 239023368,
+      "minimum_integer_pivot": 58929165906128
+    },
+    {
+      "parity": "odd",
+      "k": 0,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 58886395317704
+    },
+    {
+      "parity": "odd",
+      "k": 1,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 59000437875080
+    },
+    {
+      "parity": "odd",
+      "k": 2,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 59228014778792
+    },
+    {
+      "parity": "odd",
+      "k": 3,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 59568185838416
+    },
+    {
+      "parity": "odd",
+      "k": 4,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 60019451831384
+    },
+    {
+      "parity": "odd",
+      "k": 5,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 60579932376848
+    },
+    {
+      "parity": "odd",
+      "k": 6,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 61247162651264
+    },
+    {
+      "parity": "odd",
+      "k": 7,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 62018347493912
+    },
+    {
+      "parity": "odd",
+      "k": 8,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 62890132711928
+    },
+    {
+      "parity": "odd",
+      "k": 9,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 63858808364720
+    },
+    {
+      "parity": "odd",
+      "k": 10,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 64920257942864
+    },
+    {
+      "parity": "odd",
+      "k": 11,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 66069882136448
+    },
+    {
+      "parity": "odd",
+      "k": 12,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 67302802119488
+    },
+    {
+      "parity": "odd",
+      "k": 13,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 68613681676064
+    },
+    {
+      "parity": "odd",
+      "k": 14,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 69996981305840
+    },
+    {
+      "parity": "odd",
+      "k": 15,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 71446729529096
+    },
+    {
+      "parity": "odd",
+      "k": 16,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 72956726171144
+    },
+    {
+      "parity": "odd",
+      "k": 17,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 74520491541224
+    },
+    {
+      "parity": "odd",
+      "k": 18,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 76131368074712
+    },
+    {
+      "parity": "odd",
+      "k": 19,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 77782418690912
+    },
+    {
+      "parity": "odd",
+      "k": 20,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 79466604666920
+    },
+    {
+      "parity": "odd",
+      "k": 21,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 81176709405968
+    },
+    {
+      "parity": "odd",
+      "k": 22,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 82905389258528
+    },
+    {
+      "parity": "odd",
+      "k": 23,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 84645249753968
+    },
+    {
+      "parity": "odd",
+      "k": 24,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 86388820190000
+    },
+    {
+      "parity": "odd",
+      "k": 25,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 88128680685440
+    },
+    {
+      "parity": "odd",
+      "k": 26,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 89857360538000
+    },
+    {
+      "parity": "odd",
+      "k": 27,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 91567465277048
+    },
+    {
+      "parity": "odd",
+      "k": 28,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 93251651253056
+    },
+    {
+      "parity": "odd",
+      "k": 29,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 94902701869256
+    },
+    {
+      "parity": "odd",
+      "k": 30,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 96513578402744
+    },
+    {
+      "parity": "odd",
+      "k": 31,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 98077343772824
+    },
+    {
+      "parity": "odd",
+      "k": 32,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 99587340414872
+    },
+    {
+      "parity": "odd",
+      "k": 33,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 101037088638128
+    },
+    {
+      "parity": "odd",
+      "k": 34,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 102420388267904
+    },
+    {
+      "parity": "odd",
+      "k": 35,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 103731267824480
+    },
+    {
+      "parity": "odd",
+      "k": 36,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 104964187807520
+    },
+    {
+      "parity": "odd",
+      "k": 37,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 106113812001104
+    },
+    {
+      "parity": "odd",
+      "k": 38,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 107175261579248
+    },
+    {
+      "parity": "odd",
+      "k": 39,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 108143937232040
+    },
+    {
+      "parity": "odd",
+      "k": 40,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 109015722450056
+    },
+    {
+      "parity": "odd",
+      "k": 41,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 109786907292704
+    },
+    {
+      "parity": "odd",
+      "k": 42,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 110454137567120
+    },
+    {
+      "parity": "odd",
+      "k": 43,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 111014618112584
+    },
+    {
+      "parity": "odd",
+      "k": 44,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 111465884105552
+    },
+    {
+      "parity": "odd",
+      "k": 45,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 111806055165176
+    },
+    {
+      "parity": "odd",
+      "k": 46,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 112033632068888
+    },
+    {
+      "parity": "odd",
+      "k": 47,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 112147674626264
+    },
+    {
+      "parity": "odd",
+      "k": 48,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 112147674626264
+    },
+    {
+      "parity": "odd",
+      "k": 49,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 112033632068888
+    },
+    {
+      "parity": "odd",
+      "k": 50,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 111806055165176
+    },
+    {
+      "parity": "odd",
+      "k": 51,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 111465884105552
+    },
+    {
+      "parity": "odd",
+      "k": 52,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 111014618112584
+    },
+    {
+      "parity": "odd",
+      "k": 53,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 110454137567120
+    },
+    {
+      "parity": "odd",
+      "k": 54,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 109786907292704
+    },
+    {
+      "parity": "odd",
+      "k": 55,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 109015722450056
+    },
+    {
+      "parity": "odd",
+      "k": 56,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 108143937232040
+    },
+    {
+      "parity": "odd",
+      "k": 57,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 107175261579248
+    },
+    {
+      "parity": "odd",
+      "k": 58,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 106113812001104
+    },
+    {
+      "parity": "odd",
+      "k": 59,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 104964187807520
+    },
+    {
+      "parity": "odd",
+      "k": 60,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 103731267824480
+    },
+    {
+      "parity": "odd",
+      "k": 61,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 102420388267904
+    },
+    {
+      "parity": "odd",
+      "k": 62,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 101037088638128
+    },
+    {
+      "parity": "odd",
+      "k": 63,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 99587340414872
+    },
+    {
+      "parity": "odd",
+      "k": 64,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 98077343772824
+    },
+    {
+      "parity": "odd",
+      "k": 65,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 96513578402744
+    },
+    {
+      "parity": "odd",
+      "k": 66,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 94902701869256
+    },
+    {
+      "parity": "odd",
+      "k": 67,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 93251651253056
+    },
+    {
+      "parity": "odd",
+      "k": 68,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 91567465277048
+    },
+    {
+      "parity": "odd",
+      "k": 69,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 89857360538000
+    },
+    {
+      "parity": "odd",
+      "k": 70,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 88128680685440
+    },
+    {
+      "parity": "odd",
+      "k": 71,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 86388820190000
+    },
+    {
+      "parity": "odd",
+      "k": 72,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 84645249753968
+    },
+    {
+      "parity": "odd",
+      "k": 73,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 82905389258528
+    },
+    {
+      "parity": "odd",
+      "k": 74,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 81176709405968
+    },
+    {
+      "parity": "odd",
+      "k": 75,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 79466604666920
+    },
+    {
+      "parity": "odd",
+      "k": 76,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 77782418690912
+    },
+    {
+      "parity": "odd",
+      "k": 77,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 76131368074712
+    },
+    {
+      "parity": "odd",
+      "k": 78,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 74520491541224
+    },
+    {
+      "parity": "odd",
+      "k": 79,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 72956726171144
+    },
+    {
+      "parity": "odd",
+      "k": 80,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 71446729529096
+    },
+    {
+      "parity": "odd",
+      "k": 81,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 69996981305840
+    },
+    {
+      "parity": "odd",
+      "k": 82,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 68613681676064
+    },
+    {
+      "parity": "odd",
+      "k": 83,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 67302802119488
+    },
+    {
+      "parity": "odd",
+      "k": 84,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 66069882136448
+    },
+    {
+      "parity": "odd",
+      "k": 85,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 64920257942864
+    },
+    {
+      "parity": "odd",
+      "k": 86,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 63858808364720
+    },
+    {
+      "parity": "odd",
+      "k": 87,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 62890132711928
+    },
+    {
+      "parity": "odd",
+      "k": 88,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 62018347493912
+    },
+    {
+      "parity": "odd",
+      "k": 89,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 61247162651264
+    },
+    {
+      "parity": "odd",
+      "k": 90,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 60579932376848
+    },
+    {
+      "parity": "odd",
+      "k": 91,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 60019451831384
+    },
+    {
+      "parity": "odd",
+      "k": 92,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 59568185838416
+    },
+    {
+      "parity": "odd",
+      "k": 93,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 59228014778792
+    },
+    {
+      "parity": "odd",
+      "k": 94,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 59000437875080
+    },
+    {
+      "parity": "odd",
+      "k": 95,
+      "rounding_operator_bound": 218242224,
+      "minimum_integer_pivot": 58886395317704
+    }
+  ],
+  "conclusion": "The fixed-table boundary action is globally maximal at Q=11^T among real PSD correlation Schur multipliers on anchor/bin states."
+}

@@ -1,0 +1,30 @@
+verified leaves 500
+verified leaves 1000
+verified leaves 1500
+verified leaves 2000
+verified leaves 2500
+verified leaves 3000
+verified leaves 3500
+verified leaves 4000
+verified leaves 4500
+verified leaves 5000
+verified leaves 5500
+verified leaves 6000
+verified leaves 6500
+phase_int128.so exact batch 6784 leaves
+phase_int128.so exact batch passed 11.036205291748047 seconds
+{
+  "passed": true,
+  "leaves": 6784,
+  "splits": 969,
+  "max_depth": 10,
+  "max_conditional_budget": "1347736501871291659/1347745705099264000",
+  "min_checked_pivot": null,
+  "integer_method": "phase_int128.so rounded Schur; first 16 leaves also standard Python",
+  "score": "10601965722871/673872852549632",
+  "gain_pi_squared": "10601965722871/129383587689529344",
+  "bound_pi_squared": "80383159508049143/129383587689529344",
+  "gain_decimal": 0.000808736327591526,
+  "bound_decimal": 6.1317667798627085,
+  "certificate_sha256": "be599ca3a4f855d916d6a4cafc2ab0d24371bf68fd64327bf2dc0c9c0be834ee"
+}

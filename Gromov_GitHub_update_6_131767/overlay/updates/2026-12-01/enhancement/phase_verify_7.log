@@ -1,0 +1,30 @@
+verified leaves 500
+verified leaves 1000
+verified leaves 1500
+verified leaves 2000
+verified leaves 2500
+verified leaves 3000
+verified leaves 3500
+verified leaves 4000
+verified leaves 4500
+verified leaves 5000
+verified leaves 5500
+verified leaves 6000
+verified leaves 6500
+GMP exact batch 6784 leaves
+GMP exact batch passed 455.97438049316406 seconds
+{
+  "passed": true,
+  "leaves": 6784,
+  "splits": 969,
+  "max_depth": 10,
+  "max_conditional_budget": "12499913454141466577/12500000000000000000",
+  "min_checked_pivot": null,
+  "integer_method": "GMP rounded Schur; first 16 leaves also standard Python",
+  "score": "786644370874999/50000000000000000",
+  "gain_pi_squared": "786644370874999/9600000000000000000",
+  "bound_pi_squared": "3743132553438150553247407/6024892800000000000000000",
+  "gain_decimal": 0.0008087363275916729,
+  "bound_decimal": 6.1317667798627085,
+  "certificate_sha256": "aa97c36570d6668c409d06bcafe9b9bc90dde6defd291c434f2df41b67f97215"
+}

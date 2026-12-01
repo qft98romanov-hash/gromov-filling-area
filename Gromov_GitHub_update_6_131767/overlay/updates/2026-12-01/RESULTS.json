@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-01",
+  "problem": "Isometric filling of the circle of length 2*pi, arbitrary orientability",
+  "lower_bound_pi_squared": "160766328219326258341/258767175379058688000",
+  "lower_bound_decimal_interval": [
+    "6.1317671308818020905023514847203752927492",
+    "6.1317671308818020905023514847203752927493"
+  ],
+  "gain_over_Elliott_pi_squared": "21213134673714341/258767175379058688000",
+  "gain_decimal_interval": [
+    "0.0008090873466849137540502320218918046045",
+    "0.0008090873466849137540502320218918046046"
+  ],
+  "source_coefficient_pi_squared": "2395288871/3855931392",
+  "prior_own_coefficient_pi_squared": "346163855059091/560000000000000",
+  "antipodal_pairs": 192,
+  "phase_certificate": {
+    "leaves": 6784,
+    "splits": 969,
+    "max_depth": 10,
+    "sha256": "be599ca3a4f855d916d6a4cafc2ab0d24371bf68fd64327bf2dc0c9c0be834ee"
+  },
+  "source_replay": {
+    "status": "PASS",
+    "total_profile_obligations": 117538755,
+    "manifest": "source_replay/replay_manifest.json",
+    "note": "Recorded fresh full replay; verify_all itself checks the new certificates."
+  },
+  "fixed_base_one_generation_upper": {
+    "score_upper_exact": "187303200707305094843269520085186747453217/5020744000010041488000005020744000000000000",
+    "score_upper_decimal_interval": [
+      "0.0373058655663245304763308927531661302745",
+      "0.0373058655663245304763308927531661302746"
+    ],
+    "ceilings": {
+      "linear": {
+        "coefficient_of_pi_squared": "199669840317301649843447956114100978915817739/321327616000642655232000321327616000000000000",
+        "decimal_interval": [
+          "6.1328757213214705337483267004166577521603",
+          "6.1328757213214705337483267004166577521604"
+        ],
+        "strict_display_bound": "1533219/250000"
+      },
+      "absolute": {
+        "coefficient_of_pi_squared": "400950827567704211817948157395088228915817739/642655232001285310464000642655232000000000000",
+        "decimal_interval": [
+          "6.1576189772227973933181954635364147637340",
+          "6.1576189772227973933181954635364147637341"
+        ],
+        "strict_display_bound": "6157619/1000000"
+      }
+    }
+  },
+  "fixed_base_dyadic_upper": {
+    "schema": "fixed-base-triangular-dyadic-upper-v1",
+    "initial_antipodal_pairs": 96,
+    "base_coefficient_of_pi_squared": "2395288871/3855931392",
+    "first_generation_score_upper": "187303200707305094843269520085186747453217/5020744000010041488000005020744000000000000",
+    "finite_generation_tail_coefficient": "1/192",
+    "finite_generation_formula": "For K>=1, upper coefficient = uniform_upper_coefficient - tail_coefficient * 2**(1-K).",
+    "linear": {
+      "uniform_upper_coefficient_of_pi_squared": "604030264951914991018343873363046936747453217/963982848001927965696000963982848000000000000",
+      "decimal_interval": [
+        "6.1842799109104776098880896743743460393234",
+        "6.1842799109104776098880896743743460393235"
+      ],
+      "strict_display_bound": "6.184280",
+      "excludes_6_2": true
+    },
+    "absolute": {
+      "uniform_upper_coefficient_of_pi_squared": "1212893970703132718429844482226752686747453217/1927965696003855931392001927965696000000000000",
+      "decimal_interval": [
+        "6.2090231668118044694579584374941030508971",
+        "6.2090231668118044694579584374941030508972"
+      ],
+      "strict_display_bound": "6.209024",
+      "excludes_6_2": false,
+      "strictly_below_two_pi": true
+    }
+  },
+  "global_optimum_established": false
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "fixed-base-triangular-dyadic-upper-v1",
+  "initial_antipodal_pairs": 96,
+  "base_coefficient_of_pi_squared": "2395288871/3855931392",
+  "first_generation_score_upper": "187303200707305094843269520085186747453217/5020744000010041488000005020744000000000000",
+  "finite_generation_tail_coefficient": "1/192",
+  "finite_generation_formula": "For K>=1, upper coefficient = uniform_upper_coefficient - tail_coefficient * 2**(1-K).",
+  "linear": {
+    "uniform_upper_coefficient_of_pi_squared": "604030264951914991018343873363046936747453217/963982848001927965696000963982848000000000000",
+    "decimal_interval": [
+      "6.1842799109104776098880896743743460393234",
+      "6.1842799109104776098880896743743460393235"
+    ],
+    "strict_display_bound": "6.184280",
+    "excludes_6_2": true
+  },
+  "absolute": {
+    "uniform_upper_coefficient_of_pi_squared": "1212893970703132718429844482226752686747453217/1927965696003855931392001927965696000000000000",
+    "decimal_interval": [
+      "6.2090231668118044694579584374941030508971",
+      "6.2090231668118044694579584374941030508972"
+    ],
+    "strict_display_bound": "6.209024",
+    "excludes_6_2": false,
+    "strictly_below_two_pi": true
+  }
+}

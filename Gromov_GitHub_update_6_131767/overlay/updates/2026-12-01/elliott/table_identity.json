@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "scope": "Every entry of the archived full table, our working table, parity table and rounded allowance matches the table reconstructed from pinned coefficient JSON files.",
+  "shape": [
+    96,
+    96,
+    96
+  ],
+  "full_table_entries": 884736,
+  "canonical_little_endian_int64_data_sha256": "eee5b1b62d0b935ef7312d7ac1eef61bb2c43cce9a9f9c11a5dabb36391bf1c2",
+  "coefficient_json_sha256": "c2c806a7b9943577f1bc7c8e8e5a6040efbf7f7a04377dadda07b6f2b8630ac1"
+}

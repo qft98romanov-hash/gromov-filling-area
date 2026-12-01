@@ -1,0 +1,5 @@
+# Certificate parents and source transcripts have byte-exact SHA-256 checks.
+# Keep LF even when checking out with core.autocrlf on Windows.
+* text eol=lf
+*.npy binary
+*.pdf binary

@@ -1,0 +1,109 @@
+PASS: all 884736 published table entries, exact canonical hash.
+PASS: all 4560 local coefficients in each new certificate match the source.
+
+RUN elliott/audit_boundary_exact.py
+{
+  "source_url": "https://github.com/robinarelliott/gromov-filling-area-lean/tree/7125c395d135aa86b8dd447774d25e5e0c7c681e",
+  "source_weights_sha256": "97b57edf2da3dd1bc7209ffe7d88987f97277da654a5a30237e0b6dcc4a10e5b",
+  "weights_shape": [
+    96,
+    96,
+    96
+  ],
+  "scale": 2048,
+  "exact_boundary_action_in_pi_squared_units": "2395288871/98304",
+  "published_physical_norm_budget_NOT_replayed": "627593/16",
+  "ratio_if_published_budget_holds": "2395288871/3855931392",
+  "decimal_area_if_published_budget_holds": 6.1309580435351165,
+  "signed_symmetries": true,
+  "boundary_row_flux_endpoint_min": 0,
+  "absolute_boundary_action_gain": 0,
+  "common_bin_sign_gauge_action_gain_max": 0,
+  "aggregate_K_entry_min": 980980,
+  "contraction_gradient_denominator": 18874368,
+  "minimum_positive_prefix_numerator": "664418496",
+  "local_contraction_result": "Every nonzero feasible infinitesimal odd 1-Lipschitz coordinate contraction decreases the boundary action for fixed weights and budget."
+}
+PASS: initial rational midpoint SDP.
+verified leaves 500
+verified leaves 1000
+verified leaves 1500
+verified leaves 2000
+verified leaves 2500
+verified leaves 3000
+verified leaves 3500
+verified leaves 4000
+verified leaves 4500
+verified leaves 5000
+verified leaves 5500
+verified leaves 6000
+verified leaves 6500
+phase_int128.so exact batch 6784 leaves
+phase_int128.so exact batch passed 13.021432876586914 seconds
+PASS: final refined column, exact norm <= 1, and absolute boundary action equals signed action.
+
+RUN limit/verify_full_column_upper.py
+Verified 123 rational phase cuts for all fixed columns.
+Exact upper score: 187303200707305094843269520085186747453217/5020744000010041488000005020744000000000000
+Strict rational display bound: score < 0.03730587
+
+RUN limit/verify_midpoint_dual.py
+Verified fixed-column SDP upper score: 451386431608151469511042672778639/200829760000000000000000000000000000
+Strict rational display bound: score < 0.0022476074
+
+RUN limit/verify_midpoint_ray.py
+Verified disk-norm ray obstruction: alpha <= 2417882640681372764583945670680761718750000000/302018599531883495667945060735119855744133083
+Strict rational display bound: alpha < 8.005741
+
+RUN limit/verify_limit_decimals.py
+Verified 123 rational phase cuts for all fixed columns.
+Exact upper score: 187303200707305094843269520085186747453217/5020744000010041488000005020744000000000000
+Strict rational display bound: score < 0.03730587
+linear ['6.1328757213214705337483267004166577521603', '6.1328757213214705337483267004166577521604']
+absolute ['6.1576189772227973933181954635364147637340', '6.1576189772227973933181954635364147637341']
+Verified strict ceilings: linear < 6.132876; absolute < 6.157619.
+
+RUN limit/verify_dyadic_limits.py
+Verified 123 rational phase cuts for all fixed columns.
+Exact upper score: 187303200707305094843269520085186747453217/5020744000010041488000005020744000000000000
+Strict rational display bound: score < 0.03730587
+linear ['6.1842799109104776098880896743743460393234', '6.1842799109104776098880896743743460393235']
+absolute ['6.2090231668118044694579584374941030508971', '6.2090231668118044694579584374941030508972']
+Verified: all finite linear dyadic bounds < 6.184280 < 6.2.
+Verified: absolute dyadic ceiling < 6.209024 < 2*pi; this ceiling does not exclude 6.2.
+
+RUN audit/verify_midpoint_gram.py
+{
+  "pass": true,
+  "method": "rational Gram factor plus strictly diagonally dominant Hermitian residual",
+  "dimension": 97,
+  "matrix_denominator": 16066380800000000000000000,
+  "gram_denominator": 100000000000000000000000000000000000,
+  "minimum_integer_margin": 1606638079999999999973034531543007808464788726238967582874566502400000000000000000,
+  "margin_normalized": "0.000000000000009999999999999999999832162147824902845977537929631093910549951003277602",
+  "certificate_sha256": "5f667c7f32052636af41e9fe0c6a840a4fe5a85d1b4764cfe20152b16d166c28"
+}
+
+RUN audit/certify_correlation_limit.py
+PASS: exact antipodal symmetries, 193 rigorous cosine enclosures, 191 positive-definite Fourier blocks; even k=0 is a nonnegative graph Laplacian.
+Minimum exact pivot: 58886395317704
+
+RUN audit/verify_midpoint_flux_halfgrid.py
+{
+  "passed": true,
+  "points_per_original_bin": [
+    "left",
+    "midpoint",
+    "right"
+  ],
+  "minimum_numerator": 0,
+  "minimum_midpoint_numerator": 226438608097575989562166528,
+  "row_flux_denominator": 433067914393785544474624000,
+  "new_row_nonnegative": true,
+  "conclusion": "All boundary row fluxes are nonnegative; B_abs equals B_lin."
+}
+
+ALL REQUESTED NEW-CERTIFICATE CHECKS PASSED
+Area coefficient: 160766328219326258341/258767175379058688000
+Strict area enclosure: ['6.1317671308818020905023514847203752927492', '6.1317671308818020905023514847203752927493']
+Strict improvement enclosure: ['0.0008090873466849137540502320218918046045', '0.0008090873466849137540502320218918046046']

@@ -1,0 +1,15 @@
+{
+  "passed_nonnegative": true,
+  "minimum_halfgrid_numerator": 0,
+  "minimum_midpoint_numerator": 226438608097575989562166528,
+  "checked_points_per_old_bin": [
+    "a",
+    "a+1/2",
+    "a+1"
+  ],
+  "proof_of_sufficiency": "the boundary row flux is affine between consecutive half-grid points",
+  "row_flux_denominator": 433067914393785544474624000,
+  "negative_bins": [],
+  "midpoint_row_sign": "nonnegative because midpoint score is nonnegative",
+  "consequence": "absolute coarea boundary action equals the signed boundary action"
+}

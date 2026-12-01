@@ -1,0 +1,41 @@
+Portable verification: Python standard library only.
+Working directory: independent temporary directory.
+Input JSON files copied byte-for-byte from the final exact certificates.
+
+COMMAND: python verify_full_column_upper.py
+EXIT: 0
+Verified 123 rational phase cuts for all fixed columns.
+Exact upper score: 187303200707305094843269520085186747453217/5020744000010041488000005020744000000000000
+Strict rational display bound: score < 0.03730587
+COMMAND: python verify_midpoint_dual.py
+EXIT: 0
+Verified fixed-column SDP upper score: 451386431608151469511042672778639/200829760000000000000000000000000000
+Strict rational display bound: score < 0.0022476074
+COMMAND: python verify_midpoint_ray.py
+EXIT: 0
+Verified disk-norm ray obstruction: alpha <= 2417882640681372764583945670680761718750000000/302018599531883495667945060735119855744133083
+Strict rational display bound: alpha < 8.005741
+COMMAND: python verify_limit_decimals.py
+EXIT: 0
+Verified 123 rational phase cuts for all fixed columns.
+Exact upper score: 187303200707305094843269520085186747453217/5020744000010041488000005020744000000000000
+Strict rational display bound: score < 0.03730587
+linear ['6.1328757213214705337483267004166577521603', '6.1328757213214705337483267004166577521604']
+absolute ['6.1576189772227973933181954635364147637340', '6.1576189772227973933181954635364147637341']
+Verified strict ceilings: linear < 6.132876; absolute < 6.157619.
+
+PASS: all JSON inputs unchanged after verification.
+PASS: no hard-coded absolute paths in portable Python scripts.
+PASS: every matrix/column is bound to the neighboring midpoint_certificate.json.
+
+ADDED DYADIC VERIFICATION
+COMMAND: python verify_dyadic_limits.py
+EXIT: 0
+Verified 123 rational phase cuts for all fixed columns.
+Exact upper score: 187303200707305094843269520085186747453217/5020744000010041488000005020744000000000000
+Strict rational display bound: score < 0.03730587
+linear ['6.1842799109104776098880896743743460393234', '6.1842799109104776098880896743743460393235']
+absolute ['6.2090231668118044694579584374941030508971', '6.2090231668118044694579584374941030508972']
+Verified: all finite linear dyadic bounds < 6.184280 < 6.2.
+Verified: absolute dyadic ceiling < 6.209024 < 2*pi; this ceiling does not exclude 6.2.
+PASS: all JSON inputs unchanged.

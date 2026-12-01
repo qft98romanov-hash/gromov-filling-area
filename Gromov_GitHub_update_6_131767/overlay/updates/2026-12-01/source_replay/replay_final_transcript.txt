@@ -1,0 +1,29 @@
+INDEPENDENT FRESH REPLAY: PASS
+https://github.com/robinarelliott/gromov-filling-area-lean/tree/7125c395d135aa86b8dd447774d25e5e0c7c681e
+
+Completed UTC: 2026-12-01T17:15:00Z
+
+Exact original boundary action / pi^2 = 2395288871/98304
+Exact original physical signed norm budget = 627593/16
+Exact original area multiplier = 2395288871/3855931392
+
+Initial 24-pair certificate chain: 1204128 profile checks, PASS.
+Nested24: 663958 direct + 2530192 parity profiles, PASS.
+Ancestor48: 70538472 outer + 573310 inner profiles, PASS.
+Winner96: 38717504 direct + 3311191 parity profiles, PASS.
+Total obligations across the certificate dependency chain: 117538755.
+All canonical list coverage audits: PASS.
+All 884736 entries of the reconstructed 96-pair table match the archived and working tables: PASS.
+Archived parity table and rounded allowance match reconstruction: PASS.
+
+The 48-pair replay uses the published sparseneighbor48 exact cached kernel via the supported verify_files configuration. It visits all profiles from the beginning at the original budget.
+Cached checks use the exact PSD perturbation bound with trace charge 2*sum_(i<j)|Wnew_ij-Wref_ij|. No numerical tolerance replaces a decisive inequality.
+
+Independent boundary action check by exact cell summation and vertical slices: PASS.
+Absolute row-flux action equals signed action for these weights; no gain from taking the absolute value.
+A common bin-dependent sign or contraction factor cannot improve the fixed-table action, because the aggregate bin interaction matrix is entrywise positive.
+All nonzero feasible infinitesimal odd coordinate contractions decrease the fixed-table boundary action.
+
+Environment: {"python": "3.12.14", "platform": "Linux-6.18.64-x86_64-with-glibc2.41", "packages": {"numpy": "2.3.5", "scipy": "1.17.0", "clarabel": "0.11.1"}, "compiler": "c++ (Debian 14.2.0-19) 14.2.0", "compiler_flags": "-O3 -std=c++17; shared kernels additionally -shared -fPIC", "OPENBLAS_NUM_THREADS": "1"}
+Scope: finite certificate chain and exact arithmetic. Geometric coarea argument, construction limits and new improved bounds are documented separately.
+Lean compilation was not performed in this run.

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "parent_phase_leaves": 6784,
+  "parent_norm_bound": "1347736501871291659/1347745705099264000",
+  "exact_norm_increment": "9203227972341/1347745705099264000",
+  "resulting_norm_bound": "1",
+  "score": "21213134673714341/1347745705099264000",
+  "gain_pi_squared": "21213134673714341/258767175379058688000",
+  "bound_pi_squared": "160766328219326258341/258767175379058688000",
+  "bound_decimal_approx": 6.131767130881802,
+  "gain_decimal_approx": 0.0008090873466849137,
+  "scope": "fixed Elliott base plus midpoint columns; requires 192 antipodal pairs",
+  "certificate_sha256": "2cfba981d409160d64b7def83c1359d5a816862916f62cc7f2943b4560e91e41"
+}

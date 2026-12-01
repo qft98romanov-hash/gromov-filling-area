@@ -1,0 +1,141 @@
+{
+  "status": "PASS",
+  "completed_at_utc": "2026-12-01T17:15:00Z",
+  "scope": "All finite norm dependencies of Elliott v1 96-pair certificate replayed, including initial, nested24 and 48-pair ancestors. Analytic geometry and new corrections are separate proofs.",
+  "source_url": "https://github.com/robinarelliott/gromov-filling-area-lean/tree/7125c395d135aa86b8dd447774d25e5e0c7c681e",
+  "source_commit": "7125c395d135aa86b8dd447774d25e5e0c7c681e",
+  "source_archive_sha256": "63d84bea17cd25baeba67e9b52ea7ecbec4a1f166657e4174a8929e069db5bd7",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "clarabel": "0.11.1"
+    },
+    "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+    "compiler_flags": "-O3 -std=c++17; shared kernels additionally -shared -fPIC",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "exact_original_numbers": {
+    "boundary_action_over_pi_squared": "2395288871/98304",
+    "physical_signed_norm_budget": "627593/16",
+    "area_multiplier": "2395288871/3855931392"
+  },
+  "counts": {
+    "initial_24_pair_chain": {
+      "counts": [
+        1300,
+        4641,
+        24430,
+        27591,
+        26065,
+        4434,
+        519989,
+        4066,
+        18302,
+        34970,
+        538340
+      ],
+      "total": 1204128
+    },
+    "nested_24_pair_ancestor": {
+      "direct": 663958,
+      "parity": 2530192,
+      "total": 3194150
+    },
+    "48_pair_ancestor": {
+      "outer_by_depth": [
+        24,
+        9154,
+        1129830,
+        69399464
+      ],
+      "outer_total": 70538472,
+      "inner_total": 573310,
+      "total": 71111782
+    },
+    "96_pair_winner": {
+      "direct_by_family": [
+        48,
+        73602,
+        35398286,
+        3245568
+      ],
+      "direct_total": 38717504,
+      "parity_by_family": [
+        9154,
+        1129830,
+        2172207
+      ],
+      "parity_total": 3311191,
+      "total": 42028695
+    }
+  },
+  "total_profile_checks_in_dependency_chain": 117538755,
+  "count_note": "Counts are certificate profile obligations across successive levels, not necessarily distinct matrices across the entire chain. Cached obligations are proved by exact inherited inequalities.",
+  "coverage": "Canonical walk lists independently audited using fixed-endpoint dynamic-programming counts and signed-dihedral orbit incidences.",
+  "table_identity": {
+    "status": "passed",
+    "scope": "Every entry of the archived full table, our working table, parity table and rounded allowance matches the table reconstructed from pinned coefficient JSON files.",
+    "shape": [
+      96,
+      96,
+      96
+    ],
+    "full_table_entries": 884736,
+    "canonical_little_endian_int64_data_sha256": "eee5b1b62d0b935ef7312d7ac1eef61bb2c43cce9a9f9c11a5dabb36391bf1c2",
+    "coefficient_json_sha256": "c2c806a7b9943577f1bc7c8e8e5a6040efbf7f7a04377dadda07b6f2b8630ac1"
+  },
+  "48_pair_checker_override": {
+    "driver": "replay48_cached.py",
+    "setting": "m.verify_files=('sparseneighbor48.dylib','verify48.dylib')",
+    "changes_to_coefficients_or_budget": false,
+    "source_implementation_changed": false,
+    "all_profiles_visited_from_beginning": true,
+    "explanation": "The unchanged published strong_audit.audit runs its supported verify_files selection. The first kernel is the archived sparseneighbor48.cpp and sparsegram96.hpp; the fallback is the archived verify48.cpp.",
+    "soundness": "For a proved diag(D)+iWref >= 0 and Delta=Wnew-Wref, set r_i=sum_j |Delta_ij|. Then diag(r)+iDelta >= 0 by diagonal dominance. Its trace is 2 sum_(i<j)|Delta_ij|. The archived cache charges this exact integer cost against a previously certified trace reserve. Reference matrices are certified by Gaussian-integer Gram residuals with exact guarded arithmetic."
+  },
+  "source_file_sha256": {
+    "correct48d3/parent24.json": "72895cb70e7429ec1152299ea002d70a7d19ec3509f1d323b1f975f34c002068",
+    "dualdepth96/parent48.json": "5fc1d58cbdb6740f9008ef9169b5d08f21458c7c19b27cab24580d3539ed61d3",
+    "dualdepth96/frontload/proof-scan-00128.json": "c2c806a7b9943577f1bc7c8e8e5a6040efbf7f7a04377dadda07b6f2b8630ac1",
+    "baseline.py": "46eb6c11d5a60691e4febca160f595ecb78617e94f5f995f3e24d0c93c754990",
+    "nested_replay.py": "221e5857a1fecbb65ee7c9e9b2f08ddeeaf98595c339d1cbf258c28b41c4427c",
+    "replay_certificate.py": "8988e2176fc35c9730aff2140491224bbef4336be3839a95496036875ba2a9eb",
+    "judge96.py": "67abc93f8309f65c5077ce7efea2a013e2fa4843aa570036ec562bd26cd43da4",
+    "replay96.py": "b25b17002948dc4a4ae21895bafe2df2c436bcba1b93f7117fdc17953bb1b8df",
+    "strong_audit.py": "c47bf585f037623fc9fe19ca5835055b559b4a58a4a8bd4921bf45716401213e",
+    "strong48.py": "daaaaa132eea7e97ba9c8d1a8b303307619ba25112a1b372329ff6b205e1c8c1",
+    "sparseneighbor48.cpp": "1547d1134d504a7a00efa1810878fc01171a1d0b40d4eba3bd4caf3455314710",
+    "sparsegram96.hpp": "d4139aa68779b3deed3d4f9cf00cb9913d189d59641ffc938bcdb749495369e1",
+    "verify48.cpp": "e493478e0ce0b41bd9f866520bf1e4f6a5033028b8bfb89ce77ef377fd96bc02",
+    "strictgroup96.cpp": "0229c192cd13d9fd04d0dd94111153d94a065828e4f75194af0a5d35740ecc68",
+    "strict_reference96.hpp": "25a7680cb88d466bbc2e243a455942a426c0d37c08090fceba81b28c790e3d40",
+    "gram96_2048_192.hpp": "b6193c0446b1aeea37903536510a5cca52d2b57e54ee8de5f19d159be5e58bb2",
+    "gram96_4096_160.hpp": "abb66f690dabf816015f4f81ab446e7265b4a400173862e56ff70c9376112ea0",
+    "verify96.cpp": "a17a4be6167d1ae9b091961fc892991ecb9099b3dd9edd6faaa25b67a4342094",
+    "audit_words.cpp": "59c5f72356c102ab2238567d5d903216cb7fe863386c8680edaf1bd5d257005e",
+    "fringe_audit.cpp": "5d1d2f7c648ec8e476caac3039903955c6117d5ff8ea3f91ad9494315abc8c18",
+    "coverage_small.py": "cbe3eeae418e77b27e8507b7f3896911931ba762445725d04625bc6d8de01f2e"
+  },
+  "transcript_sha256": {
+    "coverage": "bc58faf20e6f476c3abb0d59ed218c0ec0c77dfe9d1108cbe021947ded51e5ab",
+    "baseline24": "6a6b9da51a8ce9a1e956f2a7c13fc38d3257dcbfc4aacd71855b9736a4870180",
+    "ancestor48": "917422b86835704da52f17f1abe29c44730398706b9b9ee41ca1ff4b860449b9",
+    "winner96": "05337569e0d54b4aa1e3f2fc6321b75b47b2473ef5256f622fd82e6b306d033a",
+    "table_identity": "e052588956d39bb1b6df414409fee6c1fab9a8d4423c2cb33ed74d4cfc7d0a6a"
+  },
+  "not_replayed": "The external Lean project was not built in this run. The finite proof is checked through the published Python/C++ kernels and independent boundary arithmetic.",
+  "executed_driver_sha256": {
+    "replay48_cached.py": "d05b3b4b0126fcbb451ab13b4f847e1e74945991d265cfd1676dcc14f49cc7db",
+    "verify_table_identity.py": "8f363295fc969d4df040e937d4a6e49a65c59d8ebf610c47758075c7a8163206",
+    "audit_boundary_exact.py": "c23f292f6d3933ab5bfce92d10b4e3b1b7aa1f0d3bfd0d593ff74c9edeab9116"
+  },
+  "packaged_driver_sha256": {
+    "replay48_cached.py": "d05b3b4b0126fcbb451ab13b4f847e1e74945991d265cfd1676dcc14f49cc7db",
+    "verify_table_identity.py": "107fe2df9118c32a55e7f3533706806391ba2d601b7d96678c15e25ef821fbda"
+  },
+  "portable_path_adjustment": "The packaged verify_table_identity.py reads ../elliott/weights96.npy; the executed copy read the identical working table next to the driver. The canonical full-table data hash is unchanged.",
+  "source_archive_download_url": "https://codeload.github.com/robinarelliott/gromov-filling-area-lean/zip/7125c395d135aa86b8dd447774d25e5e0c7c681e"
+}

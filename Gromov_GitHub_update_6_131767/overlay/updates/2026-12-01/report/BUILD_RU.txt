@@ -1,0 +1,13 @@
+Компиляция научной записки
+
+Нужны XeLaTeX, polyglossia с русским языком, обычные пакеты AMS,
+fontspec, geometry, booktabs, microtype, hyperref, fancyhdr и шрифты
+DejaVu Serif / DejaVu Sans / DejaVu Sans Mono.
+
+Все четыре .tex-файла должны находиться в одном каталоге.
+Из этого каталога выполните дважды:
+
+  xelatex -interaction=nonstopmode -halt-on-error audit_RU.tex
+
+В основном пакете уже есть готовый PDF. При подготовке он отрендерен
+и визуально проверен на всех 19 страницах.
